@@ -1,0 +1,706 @@
+\documentclass[11pt]{article}
+
+% ---------- Page layout ----------
+\usepackage[
+    letterpaper,
+    left=0.9in,
+    right=0.9in,
+    bottom=0.9in,
+    top=0.4in
+]{geometry}
+
+% ---------- Fonts ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% ---------- Links ----------
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+% ---------- Mathematics ----------
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{mathtools}
+
+% ---------- Tables ----------
+\usepackage{booktabs}
+\usepackage{array}
+
+% ---------- Figures ----------
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[
+    font=small,
+    labelfont=bf
+]{caption}
+\usepackage{subcaption}
+
+% ---------- Code listings ----------
+\usepackage{xcolor}
+\usepackage{listings}
+
+\definecolor{codebg}{HTML}{1E1E1E}
+\definecolor{codefg}{HTML}{D4D4D4}
+\definecolor{codegreen}{HTML}{6A9955}
+\definecolor{codeblue}{HTML}{569CD6}
+\definecolor{codestring}{HTML}{CE9178}
+\definecolor{codenumber}{HTML}{858585}
+\definecolor{codeframe}{HTML}{404040}
+
+\lstdefinestyle{pythonstyle}{
+    language=Python,
+    backgroundcolor=\color{codebg},
+    basicstyle=\ttfamily\footnotesize\color{codefg},
+    keywordstyle=\color{codeblue}\bfseries,
+    commentstyle=\color{codegreen},
+    stringstyle=\color{codestring},
+    numberstyle=\tiny\color{codenumber},
+    numbers=left,
+    numbersep=8pt,
+    frame=single,
+    rulecolor=\color{codeframe},
+    framesep=6pt,
+    breaklines=true,
+    breakatwhitespace=false,
+    showstringspaces=false,
+    tabsize=4,
+    keepspaces=true,
+    columns=fullflexible,
+    captionpos=b,
+    xleftmargin=0.5em,
+    xrightmargin=0.5em,
+    aboveskip=10pt,
+    belowskip=10pt
+}
+
+% ---------- Columbia logo ----------
+\usepackage{tikz}
+\usepackage{eso-pic}
+
+% Put Columbia logo in upper-left corner of first page
+\AddToShipoutPictureBG*{%
+    \begin{tikzpicture}[remember picture,overlay]
+        \node[
+            anchor=north west,
+            inner sep=0pt,
+            opacity=0.75
+        ]
+        at ([xshift=0.45cm,yshift=-0.45cm]current page.north west)
+        {\includegraphics[width=6cm]{mafn.png}};
+    \end{tikzpicture}
+}
+
+% ---------- Slightly tighter figure spacing ----------
+\setlength{\textfloatsep}{12pt}
+\setlength{\floatsep}{10pt}
+\setlength{\intextsep}{10pt}
+
+% ---------- Convenience ----------
+\newcommand{\excelnote}[1]{%
+    \par\smallskip
+    \noindent\textit{Excel workbook reference: #1}
+}
+
+
+% ---------- Document ----------
+\begin{document}
+
+\vspace*{0.25in}
+
+\begin{center}
+    {\Large\textbf{Nathaniel Coulter}
+    \footnote{\href{https://github.com/Nathaniel-Coulter/Smirnov}
+    {Reproducability: \textbf{github.com/Nathaniel-Coulter/Smirnov}}}}\\[3pt]
+    {\large HW 3 - Expanded}\\
+    {\normalsize Questions 6-9 Speed Testing}\\
+    {\normalsize 9 Nov 2026}
+\end{center}
+
+\vspace{0.5em}
+
+% Paste this entire file inside your document, or use \input{HW3_Sections.tex}.
+% In the preamble add \usepackage{amsmath,booktabs,graphicx,xcolor,listings}.
+% Put runtime.pdf, accuracy.pdf, speedup.pdf and throughput.pdf in figures/.
+% All table values and the two original program listings are inline.
+\begingroup
+\setcounter{section}{5}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.3em}
+\raggedbottom
+\definecolor{HWteal}{HTML}{006B67}
+\definecolor{HWink}{HTML}{16354B}
+\definecolor{HWslate}{HTML}{425A6D}
+\newcommand{\HWhead}[1]{\par\addvspace{6pt}{\sffamily\bfseries\large\color{HWteal}#1\par}\nobreak}
+\newcommand{\HWnote}[1]{\par{\small\color{HWslate}#1\par}}
+\newcommand{\HWfig}[3]{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering
+\includegraphics[width=#1\linewidth]{figures/#2.pdf}\par
+\smallskip\raggedright\small\color{HWslate}\refstepcounter{figure}\label{fig:hwiii#2}\textbf{Figure \thefigure.} #3\end{minipage}\par}
+\newsavebox{\HWtablebox}
+\newenvironment{HWtab}[1]{\par\noindent\begin{lrbox}{\HWtablebox}%
+\small\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.14}%
+\begin{tabular}{@{}#1@{}}}{\end{tabular}\end{lrbox}%
+\makebox[\linewidth][c]{\ifdim\wd\HWtablebox>\linewidth
+\resizebox{\linewidth}{!}{\usebox{\HWtablebox}}\else\usebox{\HWtablebox}\fi}\par}
+\newcommand{\HWpage}[1]{%
+    \par\addvspace{12pt}
+    {\sffamily\bfseries\LARGE\color{HWink}#1\par}
+    \nobreak\smallskip
+}
+\newcommand{\HWlabel}[1]{{\sffamily\bfseries\color{HWink}#1}}
+\color{HWink}
+
+\section{Spreadsheet pricing with 20,000 paths}
+For a non-dividend-paying stock with \(S_0=50\), \(r=\mu=0.04\), \(\sigma=0.20\) and \(T=1\), the spreadsheet gives call prices of \textbf{\$4.9731} for \(K=50\) and \textbf{\$4.4752} for \(K=51\). Both are within two cents of their Black--Scholes values.
+
+\HWhead{Stock dynamics and discounted payoffs}
+Under the risk-neutral measure, \(dS_t=rS_t\,dt+\sigma S_t\,dW_t\). For each path, draw 250 independent \(Z_j\sim N(0,1)\). With \(\Delta t=1/250=0.004\), the exact update is
+\[
+ S_{j+1}=S_j\exp\!\left[(r-\tfrac12\sigma^2)\Delta t+\sigma\sqrt{\Delta t}\,Z_j\right]
+ \approx S_j\exp(0.00008+0.01264911 Z_j).
+\]
+Use the same terminal price for both strikes. For path \(i\), the discounted payoff and its Monte Carlo average are
+\[
+ Y_i(K)=e^{-rT}\max(S_T^{(i)}-K,0),\qquad
+ \widehat C_N(K)=\frac1N\sum_{i=1}^{N}Y_i(K).
+\]
+
+\HWhead{Black--Scholes comparison}
+Writing \(\Phi\) for the standard normal CDF, the theoretical call price is
+\[
+ C_{\rm BS}=S_0\Phi(d_1)-Ke^{-rT}\Phi(d_2),\quad
+ d_1=\frac{\ln(S_0/K)+(r+\sigma^2/2)T}{\sigma\sqrt T},\quad
+ d_2=d_1-\sigma\sqrt T.
+\]
+\begin{HWtab}{rrrrrrr}
+\toprule
+\(K\) & \(d_1\) & \(d_2\) & Black--Scholes & Spreadsheet & MC minus BS & Std.\ error\\
+\midrule
+50 & 0.300000 & 0.100000 & 4.962527 & 4.973125 & \(+0.010598\) & 0.050968\\
+51 & 0.200987 & 0.000987 & 4.462857 & 4.475248 & \(+0.012391\) & 0.048778\\
+\bottomrule
+\end{HWtab}
+
+\HWhead{Excel formulas on the Pricing worksheet}
+Cells B19 through F19 contain \(50,\ 0.04,\ 0.20,\ 1,\ 250\), respectively. B24 and B25 contain the two strikes. Copy C24:E24 down one row to price the second call.
+\begin{HWtab}{lll}
+\toprule
+Cell & Quantity & Excel formula\\
+\midrule
+G19 & Time step & \verb|=E19/F19|\\
+H19 & Log drift & \verb|=(C19-D19^2/2)*G19|\\
+I19 & Shock scale & \verb|=D19*SQRT(G19)|\\
+F24 & Discount factor & \verb|=EXP(-C19*E19)|\\
+C24 & \(d_1\) & \verb|=(LN($B$19/B24)+($C$19+$D$19^2/2)*$E$19)/($D$19*SQRT($E$19))|\\
+D24 & \(d_2\) & \verb|=C24-$D$19*SQRT($E$19)|\\
+E24 & Call price & \verb|=$B$19*NORMSDIST(C24)-B24*$F$24*NORMSDIST(D24)|\\
+F8 & Pricing error & \verb|=D8-E8|\\
+G8 & Standard error & \verb|=STDEV(Paths!$C$9:$C$20008)/SQRT(B8)|\\
+H8 & Lower limit & \verb|=D8-$J$19*G8|\\
+I8 & Upper limit & \verb|=D8+$J$19*G8|\\
+\bottomrule
+\end{HWtab}
+Cell J19 holds 1.96. Copy F8 down to F13. In column G, use the same payoff ranges as the six averages in Question 7.
+\HWnote{All prices are in USD per share. Pricing!J8:J13 stores the saved reference estimates generated with NumPy PCG64 and seed 5010. Excel recalculates column D using fresh RAND() draws.}
+
+
+\section{Extending the spreadsheet to 40,000 and 60,000 paths}
+The larger samples use the first 40,000 and then all 60,000 rows of the same simulation. Each row represents one trajectory with 250 stock price updates.
+
+\HWhead{Sample formulas on the Paths worksheet}
+Cells B6:G6 link to B19, H19, I19, F24, B24 and B25 on the Pricing sheet, in that order. Column F holds the initial price. Columns G through IV contain steps 1 through 250.
+\begin{HWtab}{lllr}
+\toprule
+Cell & Description & Excel formula & Saved value\\
+\midrule
+F9 & Path 1, start & \verb|=$B$6| & 50.0000\\
+G9 & Path 1, step 1 & \verb|=F9*EXP($C$6+$D$6*NORMSINV(RAND()))| & 49.9582\\
+H9 & Path 1, step 2 & \verb|=G9*EXP($C$6+$D$6*NORMSINV(RAND()))| & 50.0356\\
+G10 & Path 2, step 1 & \verb|=F10*EXP($C$6+$D$6*NORMSINV(RAND()))| & 49.7803\\
+IV11 & Path 3, step 250 & \verb|=IU11*EXP($C$6+$D$6*NORMSINV(RAND()))| & 61.1868\\
+E9 & Path 1, expiry & \verb|=IV9| & 65.3104\\
+C9 & \(K=50\), discounted & \verb|=MAX(E9-$F$6,0)*$E$6| & 14.7101\\
+D9 & \(K=51\), discounted & \verb|=MAX(E9-$G$6,0)*$E$6| & 13.7493\\
+\bottomrule
+\end{HWtab}
+Fill G9 across to IV9 and B9:IV9 down through row 60008. The six averages below use discounted payoffs, so the discount factor enters only once.
+
+\HWhead{Spreadsheet estimates and uncertainty}
+With \(s_Y\) the sample standard deviation of the discounted payoffs, the estimated standard error and approximate 95\% confidence interval are
+\[
+ \widehat{\mathrm{SE}}=\frac{s_Y}{\sqrt N},\qquad
+ \widehat C_N\ \pm\ 1.96\,\widehat{\mathrm{SE}}.
+\]
+\begin{HWtab}{lrrlrr}
+\toprule
+Cell & Paths & \(K\) & Pricing worksheet formula & MC & BS\\
+\midrule
+D8  & 20,000 & 50 & \verb|=AVERAGE(Paths!$C$9:$C$20008)| & 4.9731 & 4.9625\\
+D11 & 20,000 & 51 & \verb|=AVERAGE(Paths!$D$9:$D$20008)| & 4.4752 & 4.4629\\
+D9  & 40,000 & 50 & \verb|=AVERAGE(Paths!$C$9:$C$40008)| & 4.9398 & 4.9625\\
+D12 & 40,000 & 51 & \verb|=AVERAGE(Paths!$D$9:$D$40008)| & 4.4398 & 4.4629\\
+D10 & 60,000 & 50 & \verb|=AVERAGE(Paths!$C$9:$C$60008)| & 4.9127 & 4.9625\\
+D13 & 60,000 & 51 & \verb|=AVERAGE(Paths!$D$9:$D$60008)| & 4.4151 & 4.4629\\
+\bottomrule
+\end{HWtab}
+\begin{HWtab}{rrrrrrr}
+\toprule
+& \multicolumn{3}{c}{\(K=50\)} & \multicolumn{3}{c}{\(K=51\)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Paths & MC minus BS & SE & 95\% interval & MC minus BS & SE & 95\% interval\\
+\midrule
+20,000 & \(+0.0106\) & 0.0510 & [4.8732, 5.0730] & \(+0.0124\) & 0.0488 & [4.3796, 4.5709]\\
+40,000 & \(-0.0227\) & 0.0360 & [4.8694, 5.0103] & \(-0.0230\) & 0.0344 & [4.3724, 4.5073]\\
+60,000 & \(-0.0498\) & 0.0292 & [4.8554, 4.9700] & \(-0.0478\) & 0.0280 & [4.3603, 4.4699]\\
+\bottomrule
+\end{HWtab}
+All six intervals contain the theoretical prices. Tripling \(N\) reduced both standard errors by about 43\%, close to \(1-1/\sqrt{3}\). The absolute pricing errors grew in this sample. Smaller standard errors describe repeated sampling and do not guarantee monotonic improvement along a single sequence.
+
+
+\section{C++ simulation and spreadsheet comparison}
+The original C++17 program generates 250 shocks per path with \texttt{mt19937\_64} and a standard normal distribution. It keeps only the current stock price, then accumulates the discounted payoff and its square for each strike. The estimates below use the same model and checkpoints as the spreadsheet.
+
+\begin{HWtab}{rrrrrrr}
+\toprule
+Paths & \(K\) & Spreadsheet & C++ & C++ minus Excel & Python & Black--Scholes\\
+\midrule
+20,000 & 50 & 4.9731 & 4.9592 & \(-0.0139\) & 4.9825 & 4.9625\\
+20,000 & 51 & 4.4752 & 4.4571 & \(-0.0182\) & 4.4815 & 4.4629\\
+40,000 & 50 & 4.9398 & 4.9294 & \(-0.0105\) & 4.9558 & 4.9625\\
+40,000 & 51 & 4.4398 & 4.4311 & \(-0.0087\) & 4.4563 & 4.4629\\
+60,000 & 50 & 4.9127 & 4.9452 & \(+0.0325\) & 4.9651 & 4.9625\\
+60,000 & 51 & 4.4151 & 4.4476 & \(+0.0325\) & 4.4643 & 4.4629\\
+\bottomrule
+\end{HWtab}
+The absolute differences between C++ and the saved spreadsheet run range from \$0.0087 to \$0.0325. With independent draws, the standard error of their difference is
+\[
+ \mathrm{SE}(\widehat C_{\rm C++}-\widehat C_{\rm Excel})
+ =\sqrt{\mathrm{SE}_{\rm C++}^{\,2}+\mathrm{SE}_{\rm Excel}^{\,2}}.
+\]
+The largest standardized difference was \(0.817\), for \(K=51\) at 60,000 paths. The observed discrepancies are consistent with sampling variation.
+
+\section{Python tests and the 10-million-path benchmark}
+The original Python program used NumPy's PCG64 generator and batches of 1,000 paths. Both programs used seed 2026. Their generators produce different samples. Each program simulated \(10^7\times250=2.5\) billion updates and priced both calls in the same run.
+
+\HWhead{Original single-threaded runs}
+\begin{HWtab}{llrrrrr}
+\toprule
+System & Program & Seconds & \(C(50)\) & SE & \(C(51)\) & SE\\
+\midrule
+Linux & C++17 & 50.653 & 4.963178 & 0.002280 & 4.463440 & 0.002183\\
+Linux & Python / NumPy & 46.226 & 4.963519 & 0.002279 & 4.463706 & 0.002181\\
+Windows & C++17 & 335.382 & 4.963178 & 0.002280 & 4.463440 & 0.002183\\
+\bottomrule
+\end{HWtab}
+On the same Linux host, Python took 4.43 seconds less than C++ (8.7\%). The Windows C++ run reproduced the Linux prices to ten decimal places. All four Linux estimates were within \$0.001 of Black--Scholes. The timers excluded compilation, tests and printing.
+
+\HWhead{Verification}
+Both programs passed deterministic stock-path, payoff and Black--Scholes tests. A separate Python run with seed 5010 reproduced the six saved spreadsheet estimates to within \(10^{-11}\). The original C++ and Python listings appear at the end. The extension below compares parallel execution with and without direct terminal sampling. The required calculations above all retain 250 steps.
+
+
+\HWpage{Clock settings and CPU comparisons}
+The first Windows run took 335.382 seconds on one thread. The parallel C++ implementation used Philox and Box--Muller normals, so a path's shocks depended on its index rather than on the thread assigned to it. This also changed the random sample relative to the original program.
+
+\HWhead{Before and after the laptop overclock}
+The first three full parallel runs used the original settings. Later runs used the reported overclock. All rows below used 10 million paths and 250 steps. CPU share measures the percentage of paths simulated by CPU workers.
+\begin{HWtab}{llrrrr}
+\toprule
+Settings & C++ mode & Workers & CPU share & Setup (s) & Simulation (s)\\
+\midrule
+Original & CPU & 10 & 100.00\% & 0.0001 & 51.2857\\
+Original & GPU & 0 & 0.00\% & 0.9586 & 1.1809\\
+Original & Hybrid & 10 & 1.98\% & 0.2642 & 1.2367\\
+\midrule
+Overclocked & CPU & 11 & 100.00\% & 0.0001 & 50.5584\\
+Overclocked & CPU & 13 & 100.00\% & 0.0001 & 44.4463\\
+Overclocked & GPU & 0 & 0.00\% & 0.2364 & 1.1418\\
+Overclocked & GPU & 0 & 0.00\% & 0.2164 & 1.1374\\
+Overclocked & Hybrid & 15 & 3.06\% & 0.2125 & 1.1710\\
+\bottomrule
+\end{HWtab}
+The two later GPU times averaged 1.1396 seconds, 3.5\% below the original 1.1809 seconds. CPU and hybrid worker counts changed. Clock settings, background browser activity and run order were uncontrolled. These observations cannot isolate an overclock effect. A separate 60,000-path GPU check took 0.0315 seconds and is excluded from all full-run comparisons.
+
+\HWhead{Comparing the two CPU environments}
+The table uses one run for each original program and three-run medians for the newer benchmark suite. The laptop used 13 CPU workers in the new suite, and the Linux host used 10.
+\begin{HWtab}{lrrr}
+\toprule
+Implementation & Windows (s) & Linux (s) & Windows / Linux\\
+\midrule
+Original C++, serial & 335.3824 & 50.6530 & \(6.62\times\)\\
+Original Python / NumPy & --- & 46.2256 & ---\\
+Parallel C++, 250 steps & 41.2701 & 9.4007 & \(4.39\times\)\\
+Parallel C++, direct & 0.1890 & 0.0386 & \(4.90\times\)\\
+Parallel Python, 250 steps & 6.7528 & 6.4023 & \(1.05\times\)\\
+Parallel Python, direct & 0.1170 & 0.0802 & \(1.46\times\)\\
+\bottomrule
+\end{HWtab}
+In an earlier Linux test of the same parallel C++ code, a single worker took 70.1480 seconds and ten workers took 11.0955 seconds, a \(6.32\times\) speedup.
+
+The 250-step Python CPU medians differed by 5.5\%, while C++ took 4.39 times as long on Windows. The operating system, hardware and software stack all changed. The timings cannot establish how much each contributed.
+\HWnote{Windows used an Intel Core i9-12900HK, GCC 13.2.0, Python 3.11.9 and NumPy 2.3.3. Linux used an AMD EPYC 9V74, GCC 14.2.0, Python 3.12.16 and NumPy 2.3.5. No serial Windows Python time was recorded.}
+
+
+\HWpage{Direct terminal sampling and repeated timings}
+A European call depends only on \(S_T\). Summing the 250 log returns gives
+\[
+ \log(S_T/S_0)=(r-\sigma^2/2)T+\sigma\sqrt{\Delta t}\sum_{j=1}^{250}Z_j,\qquad
+ \frac{1}{\sqrt{250}}\sum_{j=1}^{250}Z_j\sim N(0,1).
+\]
+Thus \(\boxed{S_T=50\exp(0.02+0.20Z)}\) with \(Z\sim N(0,1)\) has the same terminal law. Direct sampling cuts stock updates from 2.5 billion to 10 million, a 99.6\% reduction. It omits the intermediate values needed for many path-dependent payoffs.
+
+\HWhead{Windows results for 10 million paths}
+Each row contains three timed repetitions. All times are in seconds. The last column reports sample variance \(s_t^2=\sum_{i=1}^3(t_i-\bar t)^2/2\) in seconds squared, calculated before rounding.
+\begin{HWtab}{llrrrrr}
+\toprule
+Implementation & Method & Run 1 & Run 2 & Run 3 & Median & \(s_t^2\)\\
+\midrule
+C++ CPU & 250 steps & 40.82382 & 41.57479 & 41.27006 & 41.27006 & \(1.43\times10^{-1}\)\\
+C++ CPU & Direct & 0.18898 & 0.18147 & 0.18964 & 0.18898 & \(2.06\times10^{-5}\)\\
+C++ OpenCL & 250 steps & 1.13001 & 1.08698 & 1.07218 & 1.08698 & \(9.03\times10^{-4}\)\\
+C++ OpenCL & Direct & 0.08566 & 0.08407 & 0.08407 & 0.08407 & \(8.48\times10^{-7}\)\\
+C++ hybrid & 250 steps & 1.15558 & 1.17109 & 1.16284 & 1.16284 & \(6.03\times10^{-5}\)\\
+C++ hybrid & Direct & 0.07971 & 0.07874 & 0.08236 & 0.07971 & \(3.52\times10^{-6}\)\\
+\midrule
+Python CPU & 250 steps & 6.50071 & 6.75283 & 6.81408 & 6.75283 & \(2.76\times10^{-2}\)\\
+Python CPU & Direct & 0.10998 & 0.12153 & 0.11703 & 0.11703 & \(3.39\times10^{-5}\)\\
+Python CUDA & 250 steps & 1.04641 & 1.01289 & 1.01763 & 1.01763 & \(3.29\times10^{-4}\)\\
+Python CUDA & Direct & 0.19830 & 0.21586 & 0.22236 & 0.21586 & \(1.55\times10^{-4}\)\\
+Python hybrid & 250 steps & 1.11024 & 1.07165 & 1.05094 & 1.07165 & \(9.06\times10^{-4}\)\\
+Python hybrid & Direct & 0.24134 & 0.23236 & 0.23684 & 0.23684 & \(2.02\times10^{-5}\)\\
+\bottomrule
+\end{HWtab}
+\HWfig{0.87}{runtime}{Median times after warm-up. Each pair holds language and hardware mode fixed. CPU runs used 13 workers and hybrid runs used 15 CPU workers plus the RTX 3080 Ti Laptop GPU.}
+\HWnote{Timing includes random draws, price updates, applicable device transfers and payoff aggregation. Compilation, warm-up, printing and CSV writes were excluded. The full suite produced 36 timings across 12 configurations. The three repetitions measure timing variability at a fixed seed.}
+
+
+\HWpage{What changed the runtime?}
+\textbf{Python CUDA led the 250-step runs at 1.018 seconds.} Direct sampling changed the ranking. C++ hybrid led at 79.7 milliseconds, processing 125.5 million paths per second. Both results are medians of three runs after warm-up.
+
+\begin{HWtab}{lrrrrr}
+\toprule
+& \multicolumn{2}{c}{Median time (s)} & & \multicolumn{2}{c}{Setup + first run (s)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){5-6}
+Mode & 250 steps & Direct & Speedup & 250 steps & Direct\\
+\midrule
+C++ CPU    & 41.2701 & 0.1890 & \(218.38\times\) & 41.1196 & 0.1925\\
+C++ OpenCL & 1.0870  & 0.0841 & \(12.93\times\) & 1.3445 & 0.6240\\
+C++ hybrid & 1.1628  & 0.0797 & \(14.59\times\) & 1.4396 & 0.3394\\
+Python CPU & 6.7528  & 0.1170 & \(57.70\times\) & 6.7858 & 0.1418\\
+Python CUDA & 1.0176 & 0.2159 & \(4.71\times\) & 1.6741 & 1.0842\\
+Python hybrid & 1.0717 & 0.2368 & \(4.52\times\) & 1.6094 & 0.7506\\
+\bottomrule
+\end{HWtab}
+\HWfig{0.81}{speedup}{Median 250-step time divided by median direct time. On 13 CPU workers, direct C++ gained \(218.4\times\). Moving the 250-step C++ simulation from CPU to GPU gained \(38.0\times\).}
+\HWfig{0.81}{throughput}{Simulated paths per second. The panels have different horizontal scales. Each path supplies discounted payoffs for both strikes.}
+\HWnote{Including warm-up and the first run, direct Python CPU was fastest at 0.142 seconds. These totals exclude compiler and interpreter startup. The ratio \(335.3824/0.0797123\approx4{,}207\) compares the original serial C++ time with the best direct median. It combines changes to sampling, random number generation and hardware use.}
+
+\HWpage{CPU and GPU workload comparisons}
+\HWhead{Earlier Windows runs and the repeated benchmark}
+For the same 250-step calculation, the new medians were below the earlier times in all three C++ modes. The CPU and hybrid comparisons hold worker counts fixed. The earlier GPU baseline is the fastest of the three full GPU runs.
+\begin{HWtab}{lrrr}
+\toprule
+C++ implementation & Earlier time (s) & New median (s) & Time reduction\\
+\midrule
+CPU, 13 workers & 44.4463 & 41.2701 & 7.1\%\\
+OpenCL GPU & 1.1374 & 1.0870 & 4.4\%\\
+Hybrid, 15 workers & 1.1710 & 1.1628 & 0.7\%\\
+\bottomrule
+\end{HWtab}
+The earlier GPU run gave a speedup of \(335.3824/1.1374\approx295\) relative to serial Windows C++. The newer OpenCL result gives a speedup of \(308.5\times\) against that baseline. Both comparisons retain all 250 steps but change the random number generator and implementation.
+
+\HWhead{How much work did the CPU handle?}
+The C++ hybrid program divided the paths dynamically between the CPU and GPU. The Python hybrid program assigned a fixed fraction to each. The final column compares each hybrid median with its corresponding GPU-only median.
+\begin{HWtab}{llrrr}
+\toprule
+Hybrid program & Method & Mean CPU share & Mean GPU share & Hybrid minus GPU\\
+\midrule
+C++ & 250 steps & 2.94\% & 97.06\% & \(+75.86\) ms\\
+C++ & Direct & 47.87\% & 52.13\% & \(-4.36\) ms\\
+Python & 250 steps & 2.00\% & 98.00\% & \(+54.03\) ms\\
+Python & Direct & 2.00\% & 98.00\% & \(+20.97\) ms\\
+\bottomrule
+\end{HWtab}
+For direct C++, the hybrid runs took 78.74--82.36 ms and the GPU-only runs took 84.07--85.66 ms. The median fell by 5.18\% when the CPU shared the work. The ranges are disjoint, though each contains just three runs.
+
+\HWhead{Timing variability}
+To compare the spread across different time scales, divide the sample standard deviation by the mean time. This coefficient of variation ranged from 0.67\% for 250-step C++ hybrid to 5.87\% for direct Python CUDA. These values describe run-to-run timing noise. The separate pricing standard errors below measure uncertainty from sampling stock paths.
+
+\HWhead{Why direct sampling changes the ranking}
+In the GPU-only programs, copying \(10^7\) double-precision terminal prices back to the CPU moves 80 MB per run. This volume stays fixed when 250 stock updates become one. Data transfer and payoff aggregation can therefore account for a larger fraction of the direct runtime. The measurements did not time those components separately.
+
+For repeated Python pricing, CUDA processed the 250-step workload \(6.64\times\) as fast as the CPU. With direct sampling, the CPU finished in 117.0 ms compared with 215.9 ms on CUDA. For a single valuation, the recorded setup costs also favor direct Python on the CPU.
+
+
+\HWpage{Pricing accuracy at 10 million paths}
+\textbf{All 24 approximate 95\% intervals included the Black--Scholes value.} The largest absolute error was \$0.002019 per share, or 0.202 cents, for the 250-step Python CPU simulation at \(K=50\). Its standardized error was \(-0.886\).
+\[
+ z_K=\frac{\widehat C_N(K)-C_{\rm BS}(K)}{\widehat{\mathrm{SE}}_K},
+ \qquad
+ \text{95\% interval contains } C_{\rm BS}(K) \iff |z_K|\le 1.96 .
+\]
+\begin{HWtab}{llrrrr}
+\toprule
+& & \multicolumn{2}{c}{\(K=50\)} & \multicolumn{2}{c}{\(K=51\)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Implementation & Method & Price & \(z_{50}\) & Price & \(z_{51}\)\\
+\midrule
+Black--Scholes & Analytical & \textbf{4.962527} & --- & \textbf{4.462857} & ---\\
+Original C++ & 250 steps & 4.963178 & \(+0.285\) & 4.463440 & \(+0.267\)\\
+Original Python & 250 steps & 4.963519 & \(+0.435\) & 4.463706 & \(+0.389\)\\
+\midrule
+C++ and Python CUDA & 250 steps & 4.963163 & \(+0.279\) & 4.463431 & \(+0.263\)\\
+C++ and Python CUDA & Direct & 4.961101 & \(-0.625\) & 4.461503 & \(-0.620\)\\
+Python CPU & 250 steps & 4.960507 & \(-0.886\) & 4.460940 & \(-0.879\)\\
+Python CPU & Direct & 4.961526 & \(-0.439\) & 4.461702 & \(-0.529\)\\
+Python hybrid & 250 steps & 4.962258 & \(-0.118\) & 4.462543 & \(-0.144\)\\
+Python hybrid & Direct & 4.960933 & \(-0.699\) & 4.461385 & \(-0.674\)\\
+\bottomrule
+\end{HWtab}
+\HWfig{0.89}{accuracy}{Differences from Black--Scholes, in cents per share. Each horizontal interval extends 1.96 standard errors on either side of the estimate. Zero denotes agreement with the analytical price.}
+\HWhead{What the comparison establishes}
+The two methods have the same terminal law and hence the same payoff variance. Estimated standard errors were about \$0.00228 for \(K=50\) and \$0.00218 for \(K=51\) under either method. Direct sampling preserved statistical precision while reducing computation.
+
+The 24 estimates cover 12 configurations and two strikes. The two original programs appear separately for reference. Within each method, the three C++ modes and Python CUDA used matching Philox draws. Their estimates agreed to about \(2\times10^{-14}\) dollars across checkpoints, so the table and plot group them together.
+
+\HWnote{Both strikes use the same paths, and each timing repetition resets the seed. The 24 comparisons are dependent. The effective sample stays at 10 million paths per configuration across repeats. At 20,000, 40,000 and 60,000 paths, the corresponding interval counts were 24/24, 22/24 and 22/24.}
+
+
+% Original 250-step source listings.
+\lstset{basicstyle=\ttfamily\fontsize{8.8}{10.45}\selectfont,tabsize=4,numbers=left,
+numberstyle=\tiny\color{HWslate},stepnumber=1,numbersep=8pt,xleftmargin=20pt,
+keywordstyle=\color{HWteal}\bfseries,commentstyle=\color{HWslate},
+stringstyle=\color{HWink},columns=fullflexible,keepspaces=true,showstringspaces=false,
+breaklines=true,aboveskip=6pt,belowskip=4pt}
+\HWpage{Question 8 / C++ source (1 of 2)}
+\HWnote{\texttt{HW3\_Monte\_Carlo.cpp}\quad / \quad Model and payoff}
+\begin{lstlisting}[language=C++,firstnumber=1]
+// MATH G5010, Homework 3, Questions 8 and 9. Standard C++17.
+// g++ -O3 -march=native -std=c++17 HW3_Monte_Carlo.cpp -o mc
+#include <algorithm>
+#include <array>
+#include <chrono>
+#include <cmath>
+#include <ctime>
+#include <iomanip>
+#include <iostream>
+#include <random>
+#include <stdexcept>
+#include <vector>
+
+constexpr double spot = 50.0, rate = 0.04, vol = 0.20, years = 1.0;
+constexpr int steps = 250;
+constexpr double dt = years / steps;
+constexpr double drift = (rate - 0.5 * vol * vol) * dt;
+const double scale = vol * std::sqrt(dt), discount = std::exp(-rate * years);
+constexpr std::array<double, 2> strikes{50.0, 51.0};
+constexpr std::array<int, 4> counts{20000, 40000, 60000, 10000000};
+constexpr unsigned seed = 2026;
+
+double cdf(double x) { return 0.5 * std::erfc(-x / std::sqrt(2.0)); }
+
+double black_scholes(double k) {
+    double d1 = (std::log(spot / k) + (rate + vol * vol / 2) * years)
+                / (vol * std::sqrt(years));
+    double d2 = d1 - vol * std::sqrt(years);
+    return spot * cdf(d1) - k * discount * cdf(d2);
+}
+
+// Keep only the current price, applying all 250 exact GBM updates.
+template<class Draw>
+double terminal(Draw& draw) {
+    double s = spot;
+    for (int j = 0; j < steps; ++j)
+        s *= std::exp(drift + scale * draw());
+    return s;
+}
+
+double payoff(double s, double k) {
+    return discount * std::max(s - k, 0.0);
+}
+
+struct Result { int n; double k, price, se; };
+
+std::vector<Result> simulate() {
+    std::mt19937_64 engine(seed);
+    std::normal_distribution<double> normal(0.0, 1.0);
+    auto draw = [&]() { return normal(engine); };
+    std::array<double, 2> sum{}, squares{};
+    std::vector<Result> results;
+    int done = 0;
+\end{lstlisting}
+\HWpage{Question 8 / C++ source (2 of 2)}
+\HWnote{\texttt{HW3\_Monte\_Carlo.cpp}\quad / \quad Simulation and tests}
+\begin{lstlisting}[language=C++,firstnumber=54]
+    for (int n : counts) {
+        for (; done < n; ++done) {
+            double s = terminal(draw);
+            for (int i = 0; i < 2; ++i) {
+                double p = payoff(s, strikes[i]);
+                sum[i] += p;
+                squares[i] += p * p;
+            }
+        }
+        for (int i = 0; i < 2; ++i) {
+            double mean = sum[i] / n;
+            double variance = (squares[i] - sum[i] * mean) / (n - 1);
+            results.push_back({n, strikes[i], mean, std::sqrt(variance / n)});
+        }
+    }
+    return results;
+}
+
+void tests() {
+    auto check = [](double x, double expected) {
+        if (!(std::abs(x - expected) < 1e-10))
+            throw std::runtime_error("Numerical test failed");
+    };
+    check(black_scholes(50), 4.962526858637219);
+    check(black_scholes(51), 4.462856677501851);
+    check(payoff(49, 50), 0);
+    check(payoff(55, 51), 4 * std::exp(-0.04));
+    for (double z : {-0.1, 0.0, 0.1}) {
+        int calls = 0;
+        auto draw = [&](){ ++calls; return z; };
+        check(terminal(draw), 50 * std::exp(0.02 + 0.20 * std::sqrt(250.0) * z));
+        check(calls, 250);
+    }
+}
+
+int main() {
+    tests();
+    std::cout << "C++ tests passed. Seed 2026, mt19937_64, 250 steps.\n" << std::flush;
+    using Clock = std::chrono::steady_clock;
+    auto cpu = std::clock();
+    auto start = Clock::now();
+    const auto results = simulate();
+    double elapsed = std::chrono::duration<double>(Clock::now() - start).count();
+    double cpu_time = double(std::clock() - cpu) / CLOCKS_PER_SEC;
+    std::cout << "paths,strike,estimate,std_error,black_scholes,mc_minus_bs\n"
+              << std::fixed << std::setprecision(10);
+    for (const auto& row : results) {
+        double bs = black_scholes(row.k);
+        std::cout << row.n << ',' << int(row.k) << ',' << row.price << ','
+                  << row.se << ',' << bs << ',' << row.price - bs << '\n';
+    }
+    std::cout << "wall_seconds=" << elapsed << "\ncpu_seconds=" << cpu_time << '\n';
+}
+\end{lstlisting}
+\HWpage{Question 9 / Python source (1 of 2)}
+\HWnote{\texttt{HW3\_Monte\_Carlo.py}\quad / \quad Vectorized paths}
+\begin{lstlisting}[language=Python,firstnumber=1]
+"""MATH G5010, Homework 3, Questions 8 and 9. Requires Python 3 and NumPy."""
+from math import erfc, exp, log, sqrt
+from time import perf_counter, process_time
+
+import numpy as np
+
+SPOT, RATE, VOL, YEARS = 50.0, 0.04, 0.20, 1.0
+STEPS, BATCH, SEED = 250, 1000, 2026
+STRIKES = (50.0, 51.0)
+COUNTS = (20_000, 40_000, 60_000, 10_000_000)
+DT = YEARS / STEPS
+DRIFT = (RATE - VOL**2 / 2) * DT
+SCALE = VOL * sqrt(DT)
+DISCOUNT = exp(-RATE * YEARS)
+
+
+def cdf(x):
+    return 0.5 * erfc(-x / sqrt(2.0))
+
+
+def black_scholes(k):
+    d1 = (log(SPOT / k) + (RATE + VOL**2 / 2) * YEARS) / (VOL * sqrt(YEARS))
+    d2 = d1 - VOL * sqrt(YEARS)
+    return SPOT * cdf(d1) - k * DISCOUNT * cdf(d2)
+
+
+def paths(z):
+    """Transform a batch of independent normal shocks into 250 stock prices per row."""
+    z *= SCALE
+    z += DRIFT
+    np.exp(z, out=z)
+    np.cumprod(z, axis=1, out=z)
+    z *= SPOT
+    return z
+
+
+def payoff(s, k):
+    return DISCOUNT * np.maximum(s - k, 0.0)
+
+
+def simulate(seed=SEED, counts=COUNTS):
+    rng = np.random.Generator(np.random.PCG64(seed))
+    sums = [0.0, 0.0]
+    squares = [0.0, 0.0]
+    results = []
+    done = 0
+    buffer = np.empty((BATCH, STEPS), dtype=np.float64)
+\end{lstlisting}
+\HWpage{Question 9 / Python source (2 of 2)}
+\HWnote{\texttt{HW3\_Monte\_Carlo.py}\quad / \quad Estimation and tests}
+\begin{lstlisting}[language=Python,firstnumber=48]
+    for n in counts:
+        while done < n:
+            size = min(BATCH, n - done)
+            z = buffer[:size]
+            rng.standard_normal(out=z)
+            terminal = paths(z)[:, -1]
+            for j, k in enumerate(STRIKES):
+                p = payoff(terminal, k)
+                sums[j] += p.sum()
+                squares[j] += (p * p).sum()
+            done += size
+        for j, k in enumerate(STRIKES):
+            price = sums[j] / n
+            variance = (squares[j] - sums[j] * price) / (n - 1)
+            results.append((n, k, price, sqrt(variance / n)))
+    return results
+
+
+def tests():
+    np.testing.assert_allclose([black_scholes(k) for k in STRIKES],
+                               [4.962526858637219, 4.462856677501851], atol=1e-12, rtol=0)
+    np.testing.assert_allclose(payoff(np.array([49., 55.]), 51), [0, 4 * exp(-0.04)])
+    z = np.repeat(np.array([[-0.1], [0.0], [0.1]]), STEPS, axis=1)
+    expected = 50 * np.exp(0.02 + 0.20 * np.sqrt(250.0) * z[:, 0])
+    np.testing.assert_allclose(paths(z)[:, -1], expected, atol=1e-10, rtol=0)
+    # Reproduce the saved Excel run in Pricing!J8:J13, separate from timing.
+    reference = [4.973125205122067, 4.939820289192170, 4.912720762817790,
+                 4.475248111235010, 4.439827514625305, 4.415090109256856]
+    replay = simulate(seed=5010, counts=COUNTS[:3])
+    actual = [price for n, k, price, se in sorted(replay, key=lambda x: (x[1], x[0]))]
+    np.testing.assert_allclose(actual, reference, rtol=0, atol=1e-11)
+
+
+if __name__ == "__main__":
+    tests()
+    print("Python tests passed, including all six saved Excel prices.", flush=True)
+    print("Benchmark seed 2026, NumPy PCG64, 250 steps.", flush=True)
+    cpu = process_time()
+    start = perf_counter()
+    rows = simulate()
+    elapsed = perf_counter() - start
+    cpu_time = process_time() - cpu
+    print("paths,strike,estimate,std_error,black_scholes,mc_minus_bs")
+    for n, k, price, se in rows:
+        bs = black_scholes(k)
+        print(f"{n},{k:.0f},{price:.10f},{se:.10f},{bs:.10f},{price-bs:.10f}")
+    print(f"wall_seconds={elapsed:.10f}\ncpu_seconds={cpu_time:.10f}")
+\end{lstlisting}
+\clearpage
+\endgroup
+
+\end{document}
