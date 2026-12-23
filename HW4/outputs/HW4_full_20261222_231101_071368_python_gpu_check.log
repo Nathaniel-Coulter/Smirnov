@@ -1,0 +1,7 @@
+CuPy 14.3.0 b'NVIDIA GeForce RTX 3080 Ti Laptop GPU'
+Python gpu Euler plain run 1 C=5.0145266  0.001938 s
+Python gpu Euler paired run 1 C=4.7888055  0.003260 s
+Python gpu Milstein plain run 1 C=5.0151136  0.002147 s
+Python gpu Milstein paired run 1 C=4.7891610  0.003517 s
+Python gpu Exact plain run 1 C=4.8296587  0.000132 s
+Python gpu Exact paired run 1 C=4.8076711  0.000113 s

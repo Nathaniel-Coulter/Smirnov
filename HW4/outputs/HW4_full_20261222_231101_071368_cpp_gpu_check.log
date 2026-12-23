@@ -1,0 +1,7 @@
+GPU: NVIDIA GeForce RTX 3080 Ti Laptop GPU | building OpenCL kernel...
+C++ gpu Euler plain run 1 C=5.01453  0.0042914 s
+C++ gpu Euler paired run 1 C=4.78881  0.0072222 s
+C++ gpu Milstein plain run 1 C=5.01511  0.0045938 s
+C++ gpu Milstein paired run 1 C=4.78916  0.0078278 s
+C++ gpu exact plain run 1 C=4.82966  0.0002145 s
+C++ gpu exact paired run 1 C=4.80767  0.0001689 s

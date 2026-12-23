@@ -1,0 +1,35 @@
+{
+  "start": "2026-12-22T23:11:01.071368-05:00",
+  "system": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cpus": 20,
+  "settings": {
+    "scope": "full",
+    "workers": 13,
+    "hybrid_workers": 15,
+    "reps": 3,
+    "fixed_seed": false,
+    "label": ""
+  },
+  "paths": 1000000,
+  "repetitions": 3,
+  "seed": 2026,
+  "errors": [],
+  "complete": true,
+  "expected_timings": 144,
+  "cpu_python_numpy": "3.11.9 2.3.3",
+  "cuda_python_numpy_cupy_gpu": "3.11.9 2.3.3 14.3.0 b'NVIDIA GeForce RTX 3080 Ti Laptop GPU'",
+  "gpu_info": "NVIDIA GeForce RTX 3080 Ti Laptop GPU, 610.62, 16384 MiB",
+  "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+  "compiler_flags": [
+    "-O3",
+    "-std=c++17",
+    "-pthread",
+    "-march=native"
+  ],
+  "suite_seconds_before_packaging": 660.0058418000008,
+  "max_shared_stream_price_gap": 1.9984014443252818e-13,
+  "timings": 144,
+  "estimates": 288,
+  "end": "2026-12-22T23:22:01.100076-05:00"
+}
