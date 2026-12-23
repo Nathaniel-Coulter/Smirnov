@@ -1,0 +1,68 @@
+HW3  /  WINDOWS POWERSHELL
+10 CPU threads, optional NVIDIA GPU, or both
+
+1. Save HW3_Parallel.cpp in Downloads. Your current g++ may be all you need.
+   In PowerShell run the following commands.
+
+Set-Location "$HOME\Downloads"
+g++ -O3 -march=native -std=c++17 -pthread .\HW3_Parallel.cpp -o .\mc10.exe
+if ($LASTEXITCODE -eq 0) { .\mc10.exe --quick }
+
+   This leaves your original mc.exe intact. The short run stops at 60,000 paths.
+   A full run uses 10 million paths, 250 steps each, both strikes on each path.
+   Keep the terminal open to see progress and results.
+
+2. Choose a mode. Run these separately when comparing elapsed times.
+
+.\mc10.exe --threads 1
+.\mc10.exe --threads 10
+.\mc10.exe --gpu --quick
+.\mc10.exe --gpu
+.\mc10.exe --hybrid --threads 10
+
+   The default is 10 CPU workers. Windows assigns the workers to logical
+   processors. Hybrid mode splits one set of paths between CPU and GPU.
+   Check cpu_paths and gpu_paths to see the actual split. They sum to the
+   requested path count. GPU mode still uses the host for payoff statistics.
+   The fastest mode depends on device power settings and the workload.
+
+   The GPU modes use double-precision OpenCL on NVIDIA. The program checks
+   512 terminal prices against the CPU before starting. GPU initialization
+   and kernel compilation are reported separately under setup_seconds.
+   If OpenCL is missing, check the NVIDIA driver. CPU mode works without it.
+   The CUDA toolkit is unnecessary. See https://developer.nvidia.com/opencl
+
+3. Optional compiler update alongside Strawberry Perl
+   Skip the first line if MSYS2 is already installed. These commands assume
+   the default MSYS2 folder. Close other MSYS2 shells before updating.
+   Answer Y to confirm package transactions. A core update may close its
+   shell, so launch the update a second time as shown below.
+
+winget install --id MSYS2.MSYS2 --exact --source winget
+& 'C:\msys64\usr\bin\bash.exe' -lc 'pacman -Syu'
+& 'C:\msys64\usr\bin\bash.exe' -lc 'pacman -Syu'
+& 'C:\msys64\usr\bin\bash.exe' -lc 'pacman -S --needed mingw-w64-ucrt-x86_64-gcc'
+
+   In any PowerShell session where you want to use the new compiler, run
+
+$env:Path = "C:\msys64\ucrt64\bin;$env:Path"
+(Get-Command g++.exe).Source
+g++ --version
+
+   Check for C:\msys64\ucrt64\bin\g++.exe. Compile again as in step 1.
+   Keep this session open to use the matching runtime DLLs. Opening a fresh
+   PowerShell session restores your previous PATH. Leave Strawberry intact.
+   MSYS2 documentation at https://www.msys2.org/ and
+   https://www.msys2.org/docs/updating/
+
+4. Comparing results
+   Use wall_seconds for elapsed simulation time. Compare 1 and 10 workers
+   using this same executable. For a fair comparison, plug in your laptop,
+   keep the power mode fixed, and run one benchmark at a time.
+
+   Both processors use Philox4x32-10 with seed 2026 and Box-Muller normals.
+   Each path has its own counter. Expect the same samples across CPU thread
+   counts, with possible small floating-point differences on a GPU. This
+   version changes the random stream from the original mt19937_64 program.
+   Theoretical values remain 4.962527 and 4.462857. The original 335.38 s
+   timing alone cannot isolate the effects of changing thread count.
