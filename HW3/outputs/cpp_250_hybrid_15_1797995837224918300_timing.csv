@@ -1,0 +1,4 @@
+session,run,language,steps,mode,threads,total_paths,seed,rng,cpu_paths,gpu_paths,setup_seconds,wall_seconds,paths_per_second,version,numpy,cupy,gpu_name
+cpp_250_hybrid_15_1797995837224918300,1,cpp,250,hybrid,15,10000000,2026,Philox,285000,9715000,0.2840511,1.1555784,8653675.077346548,"GCC 13.2.0",,,"NVIDIA GeForce RTX 3080 Ti Laptop GPU"
+cpp_250_hybrid_15_1797995837224918300,2,cpp,250,hybrid,15,10000000,2026,Philox,299000,9701000,0.2840511,1.1710938,8539025.652770085,"GCC 13.2.0",,,"NVIDIA GeForce RTX 3080 Ti Laptop GPU"
+cpp_250_hybrid_15_1797995837224918300,3,cpp,250,hybrid,15,10000000,2026,Philox,299000,9701000,0.2840511,1.1628414,8599625.021950543,"GCC 13.2.0",,,"NVIDIA GeForce RTX 3080 Ti Laptop GPU"

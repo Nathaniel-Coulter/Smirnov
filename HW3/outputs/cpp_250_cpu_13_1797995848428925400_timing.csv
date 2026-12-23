@@ -1,0 +1,4 @@
+session,run,language,steps,mode,threads,total_paths,seed,rng,cpu_paths,gpu_paths,setup_seconds,wall_seconds,paths_per_second,version,numpy,cupy,gpu_name
+cpp_250_cpu_13_1797995848428925400,1,cpp,250,cpu,13,10000000,2026,Philox,10000000,0,0.2958094,40.8238197,244955.0305063688,"GCC 13.2.0",,,""
+cpp_250_cpu_13_1797995848428925400,2,cpp,250,cpu,13,10000000,2026,Philox,10000000,0,0.2958094,41.574788,240530.3906781196,"GCC 13.2.0",,,""
+cpp_250_cpu_13_1797995848428925400,3,cpp,250,cpu,13,10000000,2026,Philox,10000000,0,0.2958094,41.2700638,242306.3857730213,"GCC 13.2.0",,,""
