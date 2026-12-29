@@ -1,0 +1,595 @@
+{
+  "version": "pilot02-engineered-comparator-v1",
+  "source_path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shock_events\\shock_event_features_v9.parquet",
+  "source_size": 161493260,
+  "source_mtime_ns": 1776984311349301900,
+  "source_column_count": 686,
+  "exported_columns": [
+    "export_row_id",
+    "split",
+    "date_ymd",
+    "ts",
+    "model_name",
+    "direction",
+    "shock_window_s",
+    "shock_move_pts",
+    "abs_shock_move_pts",
+    "shock_velocity_pts_per_s",
+    "n_trades_in_window",
+    "trade_rate_per_s",
+    "normalized_intensity",
+    "short_vol_pts",
+    "vol_normalized_score",
+    "vel_int_score",
+    "event_price",
+    "model_trigger_score",
+    "shock_anchor_ts",
+    "shock_anchor_price",
+    "shock_size_bucket",
+    "shock_size_floor_pts",
+    "shock_duration_s",
+    "entry_price",
+    "session_bucket",
+    "future_mfe_1s",
+    "future_mae_1s",
+    "future_end_ret_1s",
+    "future_mfe_3s",
+    "future_mae_3s",
+    "future_end_ret_3s",
+    "future_mfe_5s",
+    "future_mae_5s",
+    "future_end_ret_5s",
+    "future_mfe_10s",
+    "future_mae_10s",
+    "future_end_ret_10s",
+    "future_mfe_20s",
+    "future_mae_20s",
+    "future_end_ret_20s",
+    "future_mfe_30s",
+    "future_mae_30s",
+    "future_end_ret_30s",
+    "future_mfe_60s",
+    "future_mae_60s",
+    "future_end_ret_60s",
+    "ts_us",
+    "shock_anchor_ts_us",
+    "candidate_close_us"
+  ],
+  "script_sha256": "7ccce3617ad0d433214e875db091d9a1d112a05395397d5e40e8c23474d7eb14",
+  "csv_sha256": "60c22ac60319cd5c57b97a800ec08df1185b54b26ceb44d4964e773c97033f84",
+  "polars_version": "1.38.1",
+  "rows": 301,
+  "train_dates": [
+    "2024-02-12",
+    "2024-02-13",
+    "2024-02-14",
+    "2024-02-15",
+    "2024-02-16",
+    "2024-02-20",
+    "2024-02-21",
+    "2024-02-22",
+    "2024-02-23",
+    "2024-02-26"
+  ],
+  "validation_dates": [
+    "2024-02-27",
+    "2024-02-28"
+  ],
+  "test_dates_exported": false,
+  "clock": "raw source naive microseconds; timezone/contract/session compatibility not yet confirmed",
+  "candidate_alignment": "floor(event_us/1e6)*1e6+1e6; half-open message buckets; closes 12:01:20..19:59:59 inclusive; provisional only",
+  "duplicates": "preserved; export_row_id identifies row within extraction, not permanent source ID",
+  "outcomes": "archived labels only; anchor/sign conventions not verified; never included in causal detector fitting; no test-date outcomes",
+  "per_day": [
+    {
+      "day": "2024-02-12",
+      "split": "train",
+      "all_clock_rows": 0,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": null,
+      "last_event_raw": null,
+      "unique_timestamp_direction_pairs": 0,
+      "unique_timestamps": 0,
+      "candidate_aligned_rows": 0,
+      "candidate_aligned_timestamp_direction_pairs": 0,
+      "candidate_aligned_seconds": 0,
+      "all_model_direction_counts": [],
+      "candidate_aligned_model_direction_counts": []
+    },
+    {
+      "day": "2024-02-13",
+      "split": "train",
+      "all_clock_rows": 43,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-13T13:30:00.801692",
+      "last_event_raw": "2024-02-13T19:14:15.080068",
+      "unique_timestamp_direction_pairs": 28,
+      "unique_timestamps": 28,
+      "candidate_aligned_rows": 43,
+      "candidate_aligned_timestamp_direction_pairs": 28,
+      "candidate_aligned_seconds": 25,
+      "all_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 11
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 4
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 16
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 12
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 11
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 4
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 16
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 12
+        }
+      ]
+    },
+    {
+      "day": "2024-02-14",
+      "split": "train",
+      "all_clock_rows": 22,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-14T14:30:11.355711",
+      "last_event_raw": "2024-02-14T21:00:00.620126",
+      "unique_timestamp_direction_pairs": 15,
+      "unique_timestamps": 15,
+      "candidate_aligned_rows": 17,
+      "candidate_aligned_timestamp_direction_pairs": 11,
+      "candidate_aligned_seconds": 10,
+      "all_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 8
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 1
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 11
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 2
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 6
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 1
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 8
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "day": "2024-02-15",
+      "split": "train",
+      "all_clock_rows": 12,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-15T13:30:00.101931",
+      "last_event_raw": "2024-02-15T18:22:48.622832",
+      "unique_timestamp_direction_pairs": 7,
+      "unique_timestamps": 7,
+      "candidate_aligned_rows": 12,
+      "candidate_aligned_timestamp_direction_pairs": 7,
+      "candidate_aligned_seconds": 5,
+      "all_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 3
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 3
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 3
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 3
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 3
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 3
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 3
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "day": "2024-02-16",
+      "split": "train",
+      "all_clock_rows": 24,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-16T13:30:01.122675",
+      "last_event_raw": "2024-02-16T20:50:02.560304",
+      "unique_timestamp_direction_pairs": 19,
+      "unique_timestamps": 19,
+      "candidate_aligned_rows": 23,
+      "candidate_aligned_timestamp_direction_pairs": 18,
+      "candidate_aligned_seconds": 14,
+      "all_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 6
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 3
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 9
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 6
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 6
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 3
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 9
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 5
+        }
+      ]
+    },
+    {
+      "day": "2024-02-20",
+      "split": "train",
+      "all_clock_rows": 19,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-20T14:32:30.469812",
+      "last_event_raw": "2024-02-20T20:55:24.293460",
+      "unique_timestamp_direction_pairs": 10,
+      "unique_timestamps": 10,
+      "candidate_aligned_rows": 2,
+      "candidate_aligned_timestamp_direction_pairs": 1,
+      "candidate_aligned_seconds": 1,
+      "all_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 8
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 1
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 9
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 1
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 1
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "day": "2024-02-21",
+      "split": "train",
+      "all_clock_rows": 156,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-21T18:01:31.256394",
+      "last_event_raw": "2024-02-21T23:00:02.370212",
+      "unique_timestamp_direction_pairs": 125,
+      "unique_timestamps": 125,
+      "candidate_aligned_rows": 10,
+      "candidate_aligned_timestamp_direction_pairs": 6,
+      "candidate_aligned_seconds": 5,
+      "all_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 22
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 24
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 46
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 64
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 3
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 2
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 3
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "day": "2024-02-22",
+      "split": "train",
+      "all_clock_rows": 22,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-22T13:30:00.701801",
+      "last_event_raw": "2024-02-22T23:00:02.521221",
+      "unique_timestamp_direction_pairs": 15,
+      "unique_timestamps": 15,
+      "candidate_aligned_rows": 14,
+      "candidate_aligned_timestamp_direction_pairs": 9,
+      "candidate_aligned_seconds": 8,
+      "all_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 5
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 4
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 6
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 7
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "down",
+          "rows": 4
+        },
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 2
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 4
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 4
+        }
+      ]
+    },
+    {
+      "day": "2024-02-23",
+      "split": "train",
+      "all_clock_rows": 0,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": null,
+      "last_event_raw": null,
+      "unique_timestamp_direction_pairs": 0,
+      "unique_timestamps": 0,
+      "candidate_aligned_rows": 0,
+      "candidate_aligned_timestamp_direction_pairs": 0,
+      "candidate_aligned_seconds": 0,
+      "all_model_direction_counts": [],
+      "candidate_aligned_model_direction_counts": []
+    },
+    {
+      "day": "2024-02-26",
+      "split": "train",
+      "all_clock_rows": 1,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-26T18:33:25.212962",
+      "last_event_raw": "2024-02-26T18:33:25.212962",
+      "unique_timestamp_direction_pairs": 1,
+      "unique_timestamps": 1,
+      "candidate_aligned_rows": 1,
+      "candidate_aligned_timestamp_direction_pairs": 1,
+      "candidate_aligned_seconds": 1,
+      "all_model_direction_counts": [
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 1
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "vol_normalized",
+          "direction": "down",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "day": "2024-02-27",
+      "split": "val",
+      "all_clock_rows": 2,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": "2024-02-27T15:00:01.240754",
+      "last_event_raw": "2024-02-27T15:00:01.240754",
+      "unique_timestamp_direction_pairs": 1,
+      "unique_timestamps": 1,
+      "candidate_aligned_rows": 2,
+      "candidate_aligned_timestamp_direction_pairs": 1,
+      "candidate_aligned_seconds": 1,
+      "all_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 1
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 1
+        }
+      ],
+      "candidate_aligned_model_direction_counts": [
+        {
+          "model_name": "velocity_x_intensity",
+          "direction": "up",
+          "rows": 1
+        },
+        {
+          "model_name": "vol_normalized",
+          "direction": "up",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "day": "2024-02-28",
+      "split": "val",
+      "all_clock_rows": 0,
+      "null_ts_rows": 0,
+      "date_vs_timestamp_mismatch_rows": 0,
+      "first_event_raw": null,
+      "last_event_raw": null,
+      "unique_timestamp_direction_pairs": 0,
+      "unique_timestamps": 0,
+      "candidate_aligned_rows": 0,
+      "candidate_aligned_timestamp_direction_pairs": 0,
+      "candidate_aligned_seconds": 0,
+      "all_model_direction_counts": [],
+      "candidate_aligned_model_direction_counts": []
+    }
+  ]
+}
