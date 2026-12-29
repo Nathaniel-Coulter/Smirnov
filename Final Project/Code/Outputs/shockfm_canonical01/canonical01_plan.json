@@ -1,0 +1,1119 @@
+{
+  "version": "canonical01-data-scale-v1",
+  "created_utc": "2026-12-05T08:41:59.751142+00:00",
+  "scope": "Fivefold planned training date count, same architecture/vocabulary, both native resolutions. Pilot03 holdout retired into development; new test dates reserved for future one-time evaluation. Test bars/tokens may be materialized by original builder, but no test NLL, alerts, or outcomes in this runner.",
+  "sampling": "First 160 existing nonempty weekday partition files on/after 2024-04-01, chronological; not an exchange calendar; no data/outcome screening or replacement. Nonempty means file bytes, not verified rows.",
+  "dates": {
+    "train": [
+      "2024-04-01",
+      "2024-04-02",
+      "2024-04-03",
+      "2024-04-04",
+      "2024-04-05",
+      "2024-04-08",
+      "2024-04-09",
+      "2024-04-10",
+      "2024-04-11",
+      "2024-04-12",
+      "2024-04-15",
+      "2024-04-16",
+      "2024-04-17",
+      "2024-04-18",
+      "2024-04-19",
+      "2024-04-22",
+      "2024-04-23",
+      "2024-04-24",
+      "2024-04-25",
+      "2024-04-26",
+      "2024-04-29",
+      "2024-04-30",
+      "2024-05-01",
+      "2024-05-02",
+      "2024-05-03",
+      "2024-05-06",
+      "2024-05-07",
+      "2024-05-08",
+      "2024-05-09",
+      "2024-05-10",
+      "2024-05-13",
+      "2024-05-14",
+      "2024-05-15",
+      "2024-05-16",
+      "2024-05-17",
+      "2024-05-20",
+      "2024-05-21",
+      "2024-05-22",
+      "2024-05-23",
+      "2024-05-24",
+      "2024-05-27",
+      "2024-05-28",
+      "2024-05-29",
+      "2024-05-30",
+      "2024-05-31",
+      "2024-06-03",
+      "2024-06-04",
+      "2024-06-05",
+      "2024-06-06",
+      "2024-06-07",
+      "2024-06-10",
+      "2024-06-11",
+      "2024-06-12",
+      "2024-06-13",
+      "2024-06-14",
+      "2024-06-17",
+      "2024-06-18",
+      "2024-06-19",
+      "2024-06-20",
+      "2024-06-21",
+      "2024-06-24",
+      "2024-06-25",
+      "2024-06-26",
+      "2024-06-27",
+      "2024-06-28",
+      "2024-07-01",
+      "2024-07-02",
+      "2024-07-03",
+      "2024-07-04",
+      "2024-07-05",
+      "2024-07-08",
+      "2024-07-09",
+      "2024-07-10",
+      "2024-07-11",
+      "2024-07-12",
+      "2024-07-15",
+      "2024-07-16",
+      "2024-07-17",
+      "2024-07-18",
+      "2024-07-19",
+      "2024-07-22",
+      "2024-07-23",
+      "2024-07-24",
+      "2024-07-25",
+      "2024-07-26",
+      "2024-07-29",
+      "2024-07-30",
+      "2024-07-31",
+      "2024-08-01",
+      "2024-08-02",
+      "2024-08-05",
+      "2024-08-06",
+      "2024-08-07",
+      "2024-08-08",
+      "2024-08-09",
+      "2024-08-12",
+      "2024-08-13",
+      "2024-08-14",
+      "2024-08-15",
+      "2024-08-16",
+      "2024-08-19",
+      "2024-08-20",
+      "2024-08-21",
+      "2024-08-22",
+      "2024-08-23",
+      "2024-08-26",
+      "2024-08-27",
+      "2024-08-28",
+      "2024-08-29",
+      "2024-08-30",
+      "2024-09-03",
+      "2024-09-04",
+      "2024-09-05",
+      "2024-09-06",
+      "2024-09-09",
+      "2024-09-10",
+      "2024-09-11",
+      "2024-09-12",
+      "2024-09-13",
+      "2024-09-16"
+    ],
+    "val": [
+      "2024-09-17",
+      "2024-09-18",
+      "2024-09-19",
+      "2024-09-20",
+      "2024-09-23",
+      "2024-09-24",
+      "2024-09-25",
+      "2024-09-26",
+      "2024-09-27",
+      "2024-09-30",
+      "2024-10-01",
+      "2024-10-02",
+      "2024-10-03",
+      "2024-10-04",
+      "2024-10-07",
+      "2024-10-08",
+      "2024-10-09",
+      "2024-10-10",
+      "2024-10-11",
+      "2024-10-14"
+    ],
+    "test": [
+      "2024-10-15",
+      "2024-10-16",
+      "2024-10-17",
+      "2024-10-18",
+      "2024-10-21",
+      "2024-10-22",
+      "2024-10-23",
+      "2024-10-24",
+      "2024-10-25",
+      "2024-10-28",
+      "2024-10-29",
+      "2024-10-30",
+      "2024-10-31",
+      "2024-11-01",
+      "2024-11-04",
+      "2024-11-05",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-11"
+    ]
+  },
+  "pilot03_dates_now_development": [
+    "2024-04-01",
+    "2024-04-02",
+    "2024-04-03",
+    "2024-04-04",
+    "2024-04-05",
+    "2024-04-08",
+    "2024-04-09",
+    "2024-04-10",
+    "2024-04-11",
+    "2024-04-12",
+    "2024-04-15",
+    "2024-04-16",
+    "2024-04-17",
+    "2024-04-18",
+    "2024-04-19",
+    "2024-04-22",
+    "2024-04-23",
+    "2024-04-24",
+    "2024-04-25",
+    "2024-04-26",
+    "2024-04-29",
+    "2024-04-30",
+    "2024-05-01",
+    "2024-05-02",
+    "2024-05-03",
+    "2024-05-06",
+    "2024-05-07",
+    "2024-05-08",
+    "2024-05-09",
+    "2024-05-10",
+    "2024-05-13",
+    "2024-05-14",
+    "2024-05-15",
+    "2024-05-16",
+    "2024-05-17",
+    "2024-05-20",
+    "2024-05-21",
+    "2024-05-22",
+    "2024-05-23",
+    "2024-05-24"
+  ],
+  "clock_bounds": [
+    "12:00",
+    "20:00"
+  ],
+  "warmup_s": 60,
+  "max_gap_s": 60,
+  "lookback_s": 20,
+  "stride_s": 10,
+  "raw_partition_metadata": {
+    "2024-04-01": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=01\\part-000.parquet",
+      "size_bytes": 21214097,
+      "mtime_ns": 1772250868779371100
+    },
+    "2024-04-02": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=02\\part-000.parquet",
+      "size_bytes": 27756986,
+      "mtime_ns": 1772250869508640200
+    },
+    "2024-04-03": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=03\\part-000.parquet",
+      "size_bytes": 29387745,
+      "mtime_ns": 1772250870269925000
+    },
+    "2024-04-04": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=04\\part-000.parquet",
+      "size_bytes": 39028423,
+      "mtime_ns": 1772250871262813900
+    },
+    "2024-04-05": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=05\\part-000.parquet",
+      "size_bytes": 42597631,
+      "mtime_ns": 1772250872315118200
+    },
+    "2024-04-08": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=08\\part-000.parquet",
+      "size_bytes": 31287201,
+      "mtime_ns": 1772250873220758000
+    },
+    "2024-04-09": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=09\\part-000.parquet",
+      "size_bytes": 39165731,
+      "mtime_ns": 1772250874211749400
+    },
+    "2024-04-10": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=10\\part-000.parquet",
+      "size_bytes": 60302450,
+      "mtime_ns": 1772250875753742800
+    },
+    "2024-04-11": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=11\\part-000.parquet",
+      "size_bytes": 44900161,
+      "mtime_ns": 1772250876897981300
+    },
+    "2024-04-12": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=12\\part-000.parquet",
+      "size_bytes": 43943966,
+      "mtime_ns": 1772250878009171900
+    },
+    "2024-04-15": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=15\\part-000.parquet",
+      "size_bytes": 52777352,
+      "mtime_ns": 1772250879499327000
+    },
+    "2024-04-16": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=16\\part-000.parquet",
+      "size_bytes": 53470157,
+      "mtime_ns": 1772250880869796900
+    },
+    "2024-04-17": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=17\\part-000.parquet",
+      "size_bytes": 50988985,
+      "mtime_ns": 1772250882160044300
+    },
+    "2024-04-18": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=18\\part-000.parquet",
+      "size_bytes": 50931196,
+      "mtime_ns": 1772250883431275700
+    },
+    "2024-04-19": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=19\\part-000.parquet",
+      "size_bytes": 56582877,
+      "mtime_ns": 1772250884885676100
+    },
+    "2024-04-22": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=22\\part-000.parquet",
+      "size_bytes": 39151431,
+      "mtime_ns": 1772250885971517200
+    },
+    "2024-04-23": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=23\\part-000.parquet",
+      "size_bytes": 35415255,
+      "mtime_ns": 1772250886879067800
+    },
+    "2024-04-24": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=24\\part-000.parquet",
+      "size_bytes": 41477311,
+      "mtime_ns": 1772250887937483800
+    },
+    "2024-04-25": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=25\\part-000.parquet",
+      "size_bytes": 49090591,
+      "mtime_ns": 1772250889226208000
+    },
+    "2024-04-26": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=26\\part-000.parquet",
+      "size_bytes": 37715048,
+      "mtime_ns": 1772250890187978100
+    },
+    "2024-04-29": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=29\\part-000.parquet",
+      "size_bytes": 30063614,
+      "mtime_ns": 1772250891008369500
+    },
+    "2024-04-30": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=04\\day=30\\part-000.parquet",
+      "size_bytes": 39906148,
+      "mtime_ns": 1772250892023730800
+    },
+    "2024-05-01": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=01\\part-000.parquet",
+      "size_bytes": 53060785,
+      "mtime_ns": 1772250893373346200
+    },
+    "2024-05-02": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=02\\part-000.parquet",
+      "size_bytes": 46692397,
+      "mtime_ns": 1772250894594277700
+    },
+    "2024-05-03": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=03\\part-000.parquet",
+      "size_bytes": 38963853,
+      "mtime_ns": 1772250895580933900
+    },
+    "2024-05-06": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=06\\part-000.parquet",
+      "size_bytes": 24038174,
+      "mtime_ns": 1772250896248472900
+    },
+    "2024-05-07": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=07\\part-000.parquet",
+      "size_bytes": 27838657,
+      "mtime_ns": 1772250896940484800
+    },
+    "2024-05-08": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=08\\part-000.parquet",
+      "size_bytes": 27947896,
+      "mtime_ns": 1772250897723531200
+    },
+    "2024-05-09": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=09\\part-000.parquet",
+      "size_bytes": 30974435,
+      "mtime_ns": 1772250898505743100
+    },
+    "2024-05-10": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=10\\part-000.parquet",
+      "size_bytes": 26857695,
+      "mtime_ns": 1772250899206209900
+    },
+    "2024-05-13": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=13\\part-000.parquet",
+      "size_bytes": 24904466,
+      "mtime_ns": 1772250899911210800
+    },
+    "2024-05-14": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=14\\part-000.parquet",
+      "size_bytes": 30952215,
+      "mtime_ns": 1772250900682542800
+    },
+    "2024-05-15": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=15\\part-000.parquet",
+      "size_bytes": 33907908,
+      "mtime_ns": 1772250901521960300
+    },
+    "2024-05-16": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=16\\part-000.parquet",
+      "size_bytes": 30485986,
+      "mtime_ns": 1772250902280648300
+    },
+    "2024-05-17": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=17\\part-000.parquet",
+      "size_bytes": 28053345,
+      "mtime_ns": 1772250903018294300
+    },
+    "2024-05-20": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=20\\part-000.parquet",
+      "size_bytes": 27121926,
+      "mtime_ns": 1772250903795393700
+    },
+    "2024-05-21": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=21\\part-000.parquet",
+      "size_bytes": 23661629,
+      "mtime_ns": 1772250904412553600
+    },
+    "2024-05-22": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=22\\part-000.parquet",
+      "size_bytes": 33927752,
+      "mtime_ns": 1772250905278109200
+    },
+    "2024-05-23": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=23\\part-000.parquet",
+      "size_bytes": 51315687,
+      "mtime_ns": 1772250906664856800
+    },
+    "2024-05-24": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=24\\part-000.parquet",
+      "size_bytes": 33963808,
+      "mtime_ns": 1772250907532092400
+    },
+    "2024-05-27": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=27\\part-000.parquet",
+      "size_bytes": 3798528,
+      "mtime_ns": 1772250907740329200
+    },
+    "2024-05-28": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=28\\part-000.parquet",
+      "size_bytes": 37380135,
+      "mtime_ns": 1772250908696504700
+    },
+    "2024-05-29": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=29\\part-000.parquet",
+      "size_bytes": 37631349,
+      "mtime_ns": 1772250909675959600
+    },
+    "2024-05-30": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=30\\part-000.parquet",
+      "size_bytes": 36758996,
+      "mtime_ns": 1772250910621765400
+    },
+    "2024-05-31": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=05\\day=31\\part-000.parquet",
+      "size_bytes": 48045113,
+      "mtime_ns": 1772250911909956900
+    },
+    "2024-06-03": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=03\\part-000.parquet",
+      "size_bytes": 48501202,
+      "mtime_ns": 1772250913245297900
+    },
+    "2024-06-04": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=04\\part-000.parquet",
+      "size_bytes": 48599667,
+      "mtime_ns": 1772250914466476700
+    },
+    "2024-06-05": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=05\\part-000.parquet",
+      "size_bytes": 33734483,
+      "mtime_ns": 1772250915320417400
+    },
+    "2024-06-06": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=06\\part-000.parquet",
+      "size_bytes": 35264589,
+      "mtime_ns": 1772250916227436400
+    },
+    "2024-06-07": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=07\\part-000.parquet",
+      "size_bytes": 43940130,
+      "mtime_ns": 1772250917376071200
+    },
+    "2024-06-10": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=10\\part-000.parquet",
+      "size_bytes": 34655404,
+      "mtime_ns": 1772250918357929500
+    },
+    "2024-06-11": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=11\\part-000.parquet",
+      "size_bytes": 38068607,
+      "mtime_ns": 1772250919352539700
+    },
+    "2024-06-12": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=12\\part-000.parquet",
+      "size_bytes": 48200877,
+      "mtime_ns": 1772250920644904900
+    },
+    "2024-06-13": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=13\\part-000.parquet",
+      "size_bytes": 42062423,
+      "mtime_ns": 1772250921761705200
+    },
+    "2024-06-14": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=14\\part-000.parquet",
+      "size_bytes": 38061586,
+      "mtime_ns": 1772250922831843400
+    },
+    "2024-06-17": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=17\\part-000.parquet",
+      "size_bytes": 37032000,
+      "mtime_ns": 1772250923898765800
+    },
+    "2024-06-18": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=18\\part-000.parquet",
+      "size_bytes": 33063340,
+      "mtime_ns": 1772250924762123800
+    },
+    "2024-06-19": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=19\\part-000.parquet",
+      "size_bytes": 4282759,
+      "mtime_ns": 1772250924906236000
+    },
+    "2024-06-20": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=20\\part-000.parquet",
+      "size_bytes": 42983859,
+      "mtime_ns": 1772250926059615800
+    },
+    "2024-06-21": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=21\\part-000.parquet",
+      "size_bytes": 36947870,
+      "mtime_ns": 1772250927096607600
+    },
+    "2024-06-24": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=24\\part-000.parquet",
+      "size_bytes": 37087566,
+      "mtime_ns": 1772250928152050700
+    },
+    "2024-06-25": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=25\\part-000.parquet",
+      "size_bytes": 32435775,
+      "mtime_ns": 1772250928978725000
+    },
+    "2024-06-26": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=26\\part-000.parquet",
+      "size_bytes": 34408606,
+      "mtime_ns": 1772250929839719700
+    },
+    "2024-06-27": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=27\\part-000.parquet",
+      "size_bytes": 33570832,
+      "mtime_ns": 1772250930690821000
+    },
+    "2024-06-28": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=06\\day=28\\part-000.parquet",
+      "size_bytes": 41230738,
+      "mtime_ns": 1772250931762877800
+    },
+    "2024-07-01": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=01\\part-000.parquet",
+      "size_bytes": 38832016,
+      "mtime_ns": 1772250932846386700
+    },
+    "2024-07-02": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=02\\part-000.parquet",
+      "size_bytes": 35192347,
+      "mtime_ns": 1772250933737178100
+    },
+    "2024-07-03": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=03\\part-000.parquet",
+      "size_bytes": 19646396,
+      "mtime_ns": 1772250934254229300
+    },
+    "2024-07-04": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=04\\part-000.parquet",
+      "size_bytes": 3580410,
+      "mtime_ns": 1772250934369672600
+    },
+    "2024-07-05": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=05\\part-000.parquet",
+      "size_bytes": 28622861,
+      "mtime_ns": 1772250935102192500
+    },
+    "2024-07-08": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=08\\part-000.parquet",
+      "size_bytes": 25154043,
+      "mtime_ns": 1772250935799690200
+    },
+    "2024-07-09": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=09\\part-000.parquet",
+      "size_bytes": 28462399,
+      "mtime_ns": 1772250936583161600
+    },
+    "2024-07-10": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=10\\part-000.parquet",
+      "size_bytes": 25342392,
+      "mtime_ns": 1772250937261780800
+    },
+    "2024-07-11": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=11\\part-000.parquet",
+      "size_bytes": 54667062,
+      "mtime_ns": 1772250938675034600
+    },
+    "2024-07-12": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=12\\part-000.parquet",
+      "size_bytes": 41508343,
+      "mtime_ns": 1772250939754498000
+    },
+    "2024-07-15": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=15\\part-000.parquet",
+      "size_bytes": 46605722,
+      "mtime_ns": 1772250941049955400
+    },
+    "2024-07-16": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=16\\part-000.parquet",
+      "size_bytes": 43594151,
+      "mtime_ns": 1772250942184765300
+    },
+    "2024-07-17": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=17\\part-000.parquet",
+      "size_bytes": 58242938,
+      "mtime_ns": 1772250943651907400
+    },
+    "2024-07-18": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=18\\part-000.parquet",
+      "size_bytes": 72409477,
+      "mtime_ns": 1772250945524983100
+    },
+    "2024-07-19": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=19\\part-000.parquet",
+      "size_bytes": 56782959,
+      "mtime_ns": 1772250946990522400
+    },
+    "2024-07-22": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=22\\part-000.parquet",
+      "size_bytes": 49719987,
+      "mtime_ns": 1772250948418154600
+    },
+    "2024-07-23": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=23\\part-000.parquet",
+      "size_bytes": 46016191,
+      "mtime_ns": 1772250949604183000
+    },
+    "2024-07-24": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=24\\part-000.parquet",
+      "size_bytes": 57714344,
+      "mtime_ns": 1772250951062118000
+    },
+    "2024-07-25": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=25\\part-000.parquet",
+      "size_bytes": 86458040,
+      "mtime_ns": 1772250953257238200
+    },
+    "2024-07-26": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=26\\part-000.parquet",
+      "size_bytes": 62422632,
+      "mtime_ns": 1772250954850915300
+    },
+    "2024-07-29": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=29\\part-000.parquet",
+      "size_bytes": 55986732,
+      "mtime_ns": 1772250956393769100
+    },
+    "2024-07-30": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=30\\part-000.parquet",
+      "size_bytes": 68921629,
+      "mtime_ns": 1772250958190426700
+    },
+    "2024-07-31": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=07\\day=31\\part-000.parquet",
+      "size_bytes": 68934850,
+      "mtime_ns": 1772250959988645000
+    },
+    "2024-08-01": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=01\\part-000.parquet",
+      "size_bytes": 83473025,
+      "mtime_ns": 1772250962165975200
+    },
+    "2024-08-02": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=02\\part-000.parquet",
+      "size_bytes": 89913409,
+      "mtime_ns": 1772250964533277600
+    },
+    "2024-08-05": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=05\\part-000.parquet",
+      "size_bytes": 97208949,
+      "mtime_ns": 1772250967211895400
+    },
+    "2024-08-06": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=06\\part-000.parquet",
+      "size_bytes": 74479986,
+      "mtime_ns": 1772250969099819000
+    },
+    "2024-08-07": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=07\\part-000.parquet",
+      "size_bytes": 70906659,
+      "mtime_ns": 1772250970947602100
+    },
+    "2024-08-08": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=08\\part-000.parquet",
+      "size_bytes": 60464680,
+      "mtime_ns": 1772250972534601200
+    },
+    "2024-08-09": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=09\\part-000.parquet",
+      "size_bytes": 27294211,
+      "mtime_ns": 1772250973447375100
+    },
+    "2024-08-12": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=12\\part-000.parquet",
+      "size_bytes": 40065353,
+      "mtime_ns": 1772250974584033300
+    },
+    "2024-08-13": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=13\\part-000.parquet",
+      "size_bytes": 34804436,
+      "mtime_ns": 1772250975502307400
+    },
+    "2024-08-14": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=14\\part-000.parquet",
+      "size_bytes": 23893232,
+      "mtime_ns": 1772250976290078700
+    },
+    "2024-08-15": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=15\\part-000.parquet",
+      "size_bytes": 19073990,
+      "mtime_ns": 1772250976962940800
+    },
+    "2024-08-16": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=16\\part-000.parquet",
+      "size_bytes": 17504893,
+      "mtime_ns": 1772250977581010300
+    },
+    "2024-08-19": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=19\\part-000.parquet",
+      "size_bytes": 27824651,
+      "mtime_ns": 1772250978434972100
+    },
+    "2024-08-20": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=20\\part-000.parquet",
+      "size_bytes": 31997887,
+      "mtime_ns": 1772250979300417400
+    },
+    "2024-08-21": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=21\\part-000.parquet",
+      "size_bytes": 19502437,
+      "mtime_ns": 1772250979996072600
+    },
+    "2024-08-22": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=22\\part-000.parquet",
+      "size_bytes": 24875903,
+      "mtime_ns": 1772250980855353200
+    },
+    "2024-08-23": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=23\\part-000.parquet",
+      "size_bytes": 24565088,
+      "mtime_ns": 1772250981677394500
+    },
+    "2024-08-26": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=26\\part-000.parquet",
+      "size_bytes": 37140154,
+      "mtime_ns": 1772250982677736400
+    },
+    "2024-08-27": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=27\\part-000.parquet",
+      "size_bytes": 35498485,
+      "mtime_ns": 1772250983628004800
+    },
+    "2024-08-28": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=28\\part-000.parquet",
+      "size_bytes": 44578071,
+      "mtime_ns": 1772250984815060500
+    },
+    "2024-08-29": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=29\\part-000.parquet",
+      "size_bytes": 59651969,
+      "mtime_ns": 1772250986401955900
+    },
+    "2024-08-30": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=08\\day=30\\part-000.parquet",
+      "size_bytes": 46867990,
+      "mtime_ns": 1772250987642247400
+    },
+    "2024-09-03": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=03\\part-000.parquet",
+      "size_bytes": 57217341,
+      "mtime_ns": 1772250989166196900
+    },
+    "2024-09-04": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=04\\part-000.parquet",
+      "size_bytes": 56568067,
+      "mtime_ns": 1772250990618153300
+    },
+    "2024-09-05": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=05\\part-000.parquet",
+      "size_bytes": 54487214,
+      "mtime_ns": 1772250992067629400
+    },
+    "2024-09-06": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=06\\part-000.parquet",
+      "size_bytes": 33866595,
+      "mtime_ns": 1772250993189371200
+    },
+    "2024-09-09": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=09\\part-000.parquet",
+      "size_bytes": 44984643,
+      "mtime_ns": 1772250994490618900
+    },
+    "2024-09-10": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=10\\part-000.parquet",
+      "size_bytes": 26524687,
+      "mtime_ns": 1772250995409752500
+    },
+    "2024-09-11": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=11\\part-000.parquet",
+      "size_bytes": 64476354,
+      "mtime_ns": 1772250997097210900
+    },
+    "2024-09-12": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=12\\part-000.parquet",
+      "size_bytes": 24845721,
+      "mtime_ns": 1772250997738347900
+    },
+    "2024-09-13": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=13\\part-000.parquet",
+      "size_bytes": 13593563,
+      "mtime_ns": 1772250998225955400
+    },
+    "2024-09-16": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=16\\part-000.parquet",
+      "size_bytes": 18101624,
+      "mtime_ns": 1772250998853467800
+    },
+    "2024-09-17": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=17\\part-000.parquet",
+      "size_bytes": 26835675,
+      "mtime_ns": 1772250999740787700
+    },
+    "2024-09-18": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=18\\part-000.parquet",
+      "size_bytes": 24213181,
+      "mtime_ns": 1772251000540326900
+    },
+    "2024-09-19": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=19\\part-000.parquet",
+      "size_bytes": 42246911,
+      "mtime_ns": 1772251001668264900
+    },
+    "2024-09-20": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=20\\part-000.parquet",
+      "size_bytes": 42669941,
+      "mtime_ns": 1772251002799644400
+    },
+    "2024-09-23": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=23\\part-000.parquet",
+      "size_bytes": 36751825,
+      "mtime_ns": 1772251003838116400
+    },
+    "2024-09-24": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=24\\part-000.parquet",
+      "size_bytes": 35112094,
+      "mtime_ns": 1772251004748982400
+    },
+    "2024-09-25": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=25\\part-000.parquet",
+      "size_bytes": 34115899,
+      "mtime_ns": 1772251005640915500
+    },
+    "2024-09-26": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=26\\part-000.parquet",
+      "size_bytes": 41048376,
+      "mtime_ns": 1772251006723766600
+    },
+    "2024-09-27": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=27\\part-000.parquet",
+      "size_bytes": 37423963,
+      "mtime_ns": 1772251007758211700
+    },
+    "2024-09-30": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=09\\day=30\\part-000.parquet",
+      "size_bytes": 20368967,
+      "mtime_ns": 1772251008510085200
+    },
+    "2024-10-01": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=01\\part-000.parquet",
+      "size_bytes": 26747664,
+      "mtime_ns": 1772251009430298600
+    },
+    "2024-10-02": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=02\\part-000.parquet",
+      "size_bytes": 39780634,
+      "mtime_ns": 1772251010451501400
+    },
+    "2024-10-03": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=03\\part-000.parquet",
+      "size_bytes": 23054225,
+      "mtime_ns": 1772251011224706700
+    },
+    "2024-10-04": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=04\\part-000.parquet",
+      "size_bytes": 20556943,
+      "mtime_ns": 1772251011927950300
+    },
+    "2024-10-07": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=07\\part-000.parquet",
+      "size_bytes": 23020761,
+      "mtime_ns": 1772251012781180400
+    },
+    "2024-10-08": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=08\\part-000.parquet",
+      "size_bytes": 33815936,
+      "mtime_ns": 1772251013653847200
+    },
+    "2024-10-09": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=09\\part-000.parquet",
+      "size_bytes": 33537170,
+      "mtime_ns": 1772251014534995500
+    },
+    "2024-10-10": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=10\\part-000.parquet",
+      "size_bytes": 38190400,
+      "mtime_ns": 1772251015591399900
+    },
+    "2024-10-11": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=11\\part-000.parquet",
+      "size_bytes": 29368896,
+      "mtime_ns": 1772251016363916900
+    },
+    "2024-10-14": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=14\\part-000.parquet",
+      "size_bytes": 25734154,
+      "mtime_ns": 1772251017163449100
+    },
+    "2024-10-15": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=15\\part-000.parquet",
+      "size_bytes": 44422473,
+      "mtime_ns": 1772251018354031100
+    },
+    "2024-10-16": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=16\\part-000.parquet",
+      "size_bytes": 31769915,
+      "mtime_ns": 1772251019205743800
+    },
+    "2024-10-17": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=17\\part-000.parquet",
+      "size_bytes": 20882989,
+      "mtime_ns": 1772251019912651600
+    },
+    "2024-10-18": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=18\\part-000.parquet",
+      "size_bytes": 15314131,
+      "mtime_ns": 1772251020452417200
+    },
+    "2024-10-21": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=21\\part-000.parquet",
+      "size_bytes": 17155015,
+      "mtime_ns": 1772251021081676400
+    },
+    "2024-10-22": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=22\\part-000.parquet",
+      "size_bytes": 15250755,
+      "mtime_ns": 1772251021603213100
+    },
+    "2024-10-23": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=23\\part-000.parquet",
+      "size_bytes": 22657048,
+      "mtime_ns": 1772251022366711200
+    },
+    "2024-10-24": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=24\\part-000.parquet",
+      "size_bytes": 19175412,
+      "mtime_ns": 1772251023047871300
+    },
+    "2024-10-25": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=25\\part-000.parquet",
+      "size_bytes": 18299807,
+      "mtime_ns": 1772251023735857700
+    },
+    "2024-10-28": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=28\\part-000.parquet",
+      "size_bytes": 17273739,
+      "mtime_ns": 1772251024425336700
+    },
+    "2024-10-29": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=29\\part-000.parquet",
+      "size_bytes": 19169731,
+      "mtime_ns": 1772251025085595700
+    },
+    "2024-10-30": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=30\\part-000.parquet",
+      "size_bytes": 41133086,
+      "mtime_ns": 1772251026145348900
+    },
+    "2024-10-31": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=10\\day=31\\part-000.parquet",
+      "size_bytes": 24630773,
+      "mtime_ns": 1772251026974271100
+    },
+    "2024-11-01": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=11\\day=01\\part-000.parquet",
+      "size_bytes": 23561676,
+      "mtime_ns": 1772251027799663000
+    },
+    "2024-11-04": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=11\\day=04\\part-000.parquet",
+      "size_bytes": 20410483,
+      "mtime_ns": 1772251028490904200
+    },
+    "2024-11-05": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=11\\day=05\\part-000.parquet",
+      "size_bytes": 37410365,
+      "mtime_ns": 1772251029461756400
+    },
+    "2024-11-06": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=11\\day=06\\part-000.parquet",
+      "size_bytes": 45675448,
+      "mtime_ns": 1772251030653837500
+    },
+    "2024-11-07": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=11\\day=07\\part-000.parquet",
+      "size_bytes": 16194742,
+      "mtime_ns": 1772251031202703900
+    },
+    "2024-11-08": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=11\\day=08\\part-000.parquet",
+      "size_bytes": 14798728,
+      "mtime_ns": 1772251031713396300
+    },
+    "2024-11-11": {
+      "path": "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\es_t2_parquet\\year=2024\\month=11\\day=11\\part-000.parquet",
+      "size_bytes": 25831637,
+      "mtime_ns": 1772251032442233100
+    }
+  },
+  "source_hashes": {
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\run_config.json": "3b9b605429eac3f8475fd9040f21959482d42d9a0204f86c4425223b74abbad6",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\tokens_250ms_v2\\token_schema.json": "582a4adf727bb7b1ba32e6d3e2b1cdfb0845d87c207670610432ca5d9c4ba59b",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\shockfm_schema.json": "e60d162d72d863d4a1a689c6796120e9a4d5b18d2ee2b02f0ec2081c69c918f7",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\run_config.json": "c76d65bda6f0a581706229cb12d66afd8374ed5477f0dde967d8fffc6cf3ba51",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\tokens_1s_v2\\token_schema.json": "c4aa75775e98340e18deb8a15550b7961e7fdda270f5dea917670f3e7354b90e",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\shockfm_schema.json": "7706aed5ff556a48d1ed634201d4cfedcf7d90ee1c23eea7c5de124c29c9a584",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_pilot03_holdout_v1\\holdout_summary.json": "51322bb81161b4dc39606d3b784ba42485944261c46a766a7f741247dce13ea1",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_pilot03_holdout_v1\\freeze_manifest.json": "a97e2462d66ea9103b9f102b3d6a5f22f1d9cea6d1929049edf672ccfcfe2993"
+  },
+  "script_hashes": {
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\src\\run_shockfm_canonical01_v1.py": "00b1e96e8f611cd5efb01c3367664f36cbe3a9d7caaeef69c4a60f106ef41201",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\src\\build_shockfm_sequence_dataset_v2.py": "830b245c0a9396e69b8b99c0a38c6b413472c7bf184fce876ee34abbaa22ee1f",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\src\\prepare_shockfm_1s_dataset_v2.py": "237450a0c2877d16a6b3743cd98135076da9be11d3558914683a7e9a7ef6b92e",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\src\\fit_shockfm_tokenizer_v3.py": "cd5056712f1efd8963765c0fa88ae9004cccfcbe3607eb3ce04d97d70c11504c",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\src\\train_shockfm_v2.py": "942107af4537019f7eca72dbebc72d83a2b5b3791f7826224607f9b0f7046001",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\src\\shockfm_model.py": "0417dea6ee8ac85c8f70ceb9b29fa261d8bb0afa2ea02c4a5615a8708a91b66f"
+  },
+  "model_configs": {
+    "250ms": {
+      "config": {
+        "group_vocab_sizes": {
+          "price_activity": 405,
+          "event_intensity": 625,
+          "flow": 125,
+          "book_activity": 125,
+          "spread_microprice": 189,
+          "l1_depth": 729
+        },
+        "groups": [
+          "price_activity",
+          "event_intensity",
+          "flow",
+          "book_activity",
+          "spread_microprice",
+          "l1_depth"
+        ],
+        "seq_len": 79,
+        "d_model": 128,
+        "n_layers": 3,
+        "n_heads": 4,
+        "d_ff": 512,
+        "dropout": 0.1,
+        "tie_group_embeddings": false
+      },
+      "n_params": 1168128,
+      "pilot_token_schema_sha256": "582a4adf727bb7b1ba32e6d3e2b1cdfb0845d87c207670610432ca5d9c4ba59b",
+      "pilot_token_sha256": "eb08fb7c67c502047033569e04bae2bcd70825af40d4fc4d023486cdf9e174bc"
+    },
+    "1s": {
+      "config": {
+        "group_vocab_sizes": {
+          "price_activity": 540,
+          "event_intensity": 625,
+          "flow": 225,
+          "book_activity": 125,
+          "spread_microprice": 189,
+          "l1_depth": 729
+        },
+        "groups": [
+          "price_activity",
+          "event_intensity",
+          "flow",
+          "book_activity",
+          "spread_microprice",
+          "l1_depth"
+        ],
+        "seq_len": 19,
+        "d_model": 128,
+        "n_layers": 3,
+        "n_heads": 4,
+        "d_ff": 512,
+        "dropout": 0.1,
+        "tie_group_embeddings": false
+      },
+      "n_params": 1220608,
+      "pilot_token_schema_sha256": "c4aa75775e98340e18deb8a15550b7961e7fdda270f5dea917670f3e7354b90e",
+      "pilot_token_sha256": "15030329a235e7c21c0b5aef03e8fcfc69aef871e098cc35e2d5cfc57393eba2"
+    }
+  },
+  "train_parameters": {
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "seeds": [
+      2026,
+      17,
+      29
+    ],
+    "device": "cuda"
+  },
+  "interpretation": "Same model dimensions, exact Pilot03 fitted token bins and IDs, same epochs; number of optimizer updates grows with corpus. A fixed-update-budget comparison and separate train-refitted tokenization can be studied later. New holdout is untouched by ShockFM evaluation, not claimed unseen by all historical engineered-strategy research.",
+  "test_scored": false
+}

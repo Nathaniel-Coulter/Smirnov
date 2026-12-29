@@ -1,0 +1,234 @@
+{
+  "plan_sha256": "a5e36777bb9df05b2014308e762e1fe27b4fe5b3fd22600cf474683fa2aac25a",
+  "datasets": {
+    "250ms": {
+      "shape": [
+        454725,
+        80,
+        6
+      ],
+      "splits": {
+        "train": [
+          0,
+          339868
+        ],
+        "val": [
+          339868,
+          397285
+        ],
+        "test": [
+          397285,
+          454725
+        ]
+      },
+      "occupancy": {
+        "price_activity": {
+          "train": {
+            "occupied": 135,
+            "vocab": 405,
+            "dominant_fraction": 0.22234463085668554,
+            "entropy_nats": 3.109471638493169
+          },
+          "val": {
+            "occupied": 135,
+            "vocab": 405,
+            "dominant_fraction": 0.22878698817423412,
+            "entropy_nats": 3.058040589336908
+          }
+        },
+        "event_intensity": {
+          "train": {
+            "occupied": 101,
+            "vocab": 625,
+            "dominant_fraction": 0.20885277519507572,
+            "entropy_nats": 2.9917746894577615
+          },
+          "val": {
+            "occupied": 97,
+            "vocab": 625,
+            "dominant_fraction": 0.22225778079662817,
+            "entropy_nats": 2.956089113346021
+          }
+        },
+        "flow": {
+          "train": {
+            "occupied": 43,
+            "vocab": 125,
+            "dominant_fraction": 0.4977509283015759,
+            "entropy_nats": 2.324337984257059
+          },
+          "val": {
+            "occupied": 43,
+            "vocab": 125,
+            "dominant_fraction": 0.5228140184962642,
+            "entropy_nats": 2.2310490381783197
+          }
+        },
+        "book_activity": {
+          "train": {
+            "occupied": 46,
+            "vocab": 125,
+            "dominant_fraction": 0.19581102074923207,
+            "entropy_nats": 2.8769035380434715
+          },
+          "val": {
+            "occupied": 46,
+            "vocab": 125,
+            "dominant_fraction": 0.4346667798735566,
+            "entropy_nats": 2.3776362051848743
+          }
+        },
+        "spread_microprice": {
+          "train": {
+            "occupied": 126,
+            "vocab": 189,
+            "dominant_fraction": 0.03762346705191427,
+            "entropy_nats": 4.079571063516276
+          },
+          "val": {
+            "occupied": 126,
+            "vocab": 189,
+            "dominant_fraction": 0.03763280039012836,
+            "entropy_nats": 4.077138036977171
+          }
+        },
+        "l1_depth": {
+          "train": {
+            "occupied": 164,
+            "vocab": 729,
+            "dominant_fraction": 0.017631698188708557,
+            "entropy_nats": 4.827212193290368
+          },
+          "val": {
+            "occupied": 164,
+            "vocab": 729,
+            "dominant_fraction": 0.022045300172422802,
+            "entropy_nats": 4.701155302162594
+          }
+        }
+      },
+      "active_fraction_train": 0.9363580860804783,
+      "active_fraction_val": 0.9233702561959002
+    },
+    "1s": {
+      "shape": [
+        454725,
+        20,
+        6
+      ],
+      "splits": {
+        "train": [
+          0,
+          339868
+        ],
+        "val": [
+          339868,
+          397285
+        ],
+        "test": [
+          397285,
+          454725
+        ]
+      },
+      "occupancy": {
+        "price_activity": {
+          "train": {
+            "occupied": 180,
+            "vocab": 540,
+            "dominant_fraction": 0.15552552755775773,
+            "entropy_nats": 4.00486452221973
+          },
+          "val": {
+            "occupied": 180,
+            "vocab": 540,
+            "dominant_fraction": 0.16273751676332793,
+            "entropy_nats": 3.9509864922805216
+          }
+        },
+        "event_intensity": {
+          "train": {
+            "occupied": 132,
+            "vocab": 625,
+            "dominant_fraction": 0.1310449939388233,
+            "entropy_nats": 3.598338461058705
+          },
+          "val": {
+            "occupied": 127,
+            "vocab": 625,
+            "dominant_fraction": 0.1458061201386349,
+            "entropy_nats": 3.605071984974758
+          }
+        },
+        "flow": {
+          "train": {
+            "occupied": 65,
+            "vocab": 225,
+            "dominant_fraction": 0.16008450339543587,
+            "entropy_nats": 3.575206295468632
+          },
+          "val": {
+            "occupied": 65,
+            "vocab": 225,
+            "dominant_fraction": 0.17514847519027466,
+            "entropy_nats": 3.5134423392777703
+          }
+        },
+        "book_activity": {
+          "train": {
+            "occupied": 43,
+            "vocab": 125,
+            "dominant_fraction": 0.18241949815810843,
+            "entropy_nats": 2.6049347468341937
+          },
+          "val": {
+            "occupied": 40,
+            "vocab": 125,
+            "dominant_fraction": 0.3633079053242071,
+            "entropy_nats": 2.286604537491411
+          }
+        },
+        "spread_microprice": {
+          "train": {
+            "occupied": 126,
+            "vocab": 189,
+            "dominant_fraction": 0.040012740240328595,
+            "entropy_nats": 4.067400249279449
+          },
+          "val": {
+            "occupied": 126,
+            "vocab": 189,
+            "dominant_fraction": 0.040518487555950326,
+            "entropy_nats": 4.071722549045333
+          }
+        },
+        "l1_depth": {
+          "train": {
+            "occupied": 167,
+            "vocab": 729,
+            "dominant_fraction": 0.01752489201690068,
+            "entropy_nats": 4.828150679616588
+          },
+          "val": {
+            "occupied": 167,
+            "vocab": 729,
+            "dominant_fraction": 0.020769110193845027,
+            "entropy_nats": 4.701776678150885
+          }
+        }
+      },
+      "active_fraction_train": 0.9924358868737274,
+      "active_fraction_val": 0.9924020760401971
+    }
+  },
+  "file_hashes": {
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\canonical01\\shockfm_schema.json": "37c237b5fdde3a6a300e8cd2f7a98bfca900a3809c25d50bfd99e9ad75dbfacf",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\canonical01\\tokens_250ms_v2\\token_schema.json": "f4845049e13747a6579cbb2cc15a0050f82edd2f374fca80dada2f91f1355e6a",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\canonical01\\tokens_250ms_v2\\tokens.npy": "0ca51bdbaf9558830f6ab03c4ed692da9c1ee41d502a45030e9a70ce9a25cbf2",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\canonical01\\tokens_250ms_v2\\active_mask.npy": "d4c887346e328c1ff91b8e841e33905494989402625b735d3b28198c850d4531",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\canonical01_1s\\shockfm_schema.json": "e512f3ed6f329faf0fb88fdb1cce5d47f258611caef005df7f9fb0abc5acfe85",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\canonical01_1s\\tokens_1s_v2\\token_schema.json": "0688c3818cc274ebbf89c99ad6758dd4bcaa6381b2dcdde0929456d29d6529d9",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\canonical01_1s\\tokens_1s_v2\\tokens.npy": "e69e5ef25129cc0e727eb973a58c946591960897c1f093a85f2b05e5badfc318",
+    "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\canonical01_1s\\tokens_1s_v2\\active_mask.npy": "0ff3ee38ef03cd229638fa0ba3a478a6c951c32309760a2a1f58b0b4bc7c6371"
+  },
+  "test_scored": false
+}
