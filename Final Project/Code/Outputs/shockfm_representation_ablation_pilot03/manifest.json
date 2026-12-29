@@ -1,0 +1,325 @@
+{
+  "version": "representation-ablation-v1",
+  "source_hashes": {
+    "one": "cbcebbbb76d0e178178482122b1e8c55b78daf56418262e0485d79487e91ca90",
+    "quarter": "53228a850900ff8007c0cd2fc32305c68fa56fdcf32ab71420271a11758f8e5c",
+    "transition_v2": "0c89dde6d60d2fc1c461e88e727a9fecc97555cd16545fa9d7ba6602cd5b02bc",
+    "script": "ed28f4da28c05e3804f1dd7c8d360e150f74775e4ad0a67bd998eb9c03502685"
+  },
+  "ablation_script_sha256": "678afed7adfa18d28900e95f9d5b77d78cc6760f167cd6fb348f5412244e9882",
+  "native_summary_sha256": "b7db10daff90a6b4df5443976ab34b2f20537e0fd37d922be1a1ed8d229edca6",
+  "code_hashes": {
+    "fit_shockfm_tokenizer_v3.py": "cd5056712f1efd8963765c0fa88ae9004cccfcbe3607eb3ce04d97d70c11504c",
+    "score_shockfm_v3.py": "955f30b3192cb0f11dbe41ee4282eaa95867c00a0fcb3276ed22f9b0b60ef1ef",
+    "score_shockfm_250ms_v4.py": "b9667ffb1b69b1a457c29702a34c35d7ad14893da32b47454aab10be0e31cc8b"
+  },
+  "inputs": {
+    "2024-04-01": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-01.npz": "0d126aeb24a5622cfae55920652d7a11f9a91c524425be8fd00ad1d71dadf3e2",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-01.npz": "4192b61ccae46d50653c388e9d66ef74ad85d5733a9478807f6339515511f82d",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-01.npz": "9977c2027e72118a5c44601689219b4ec8580f9c2605fd806484f4af2d5c9de5",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-01.npz": "b79a3f295f954079869de3341a2bd5accf6e9868d1fa83283f915c22c798dc97"
+    },
+    "2024-04-02": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-02.npz": "c0bd95fb6e7dc95f5a31b9b169a72c39db3768c4f06ef06041ff09a1b1930e87",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-02.npz": "dacddbdf0f2f0dc4c000bb9e69293858105675eef19a8b3611e866a53a69644a",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-02.npz": "532a9ab729a91db804f1c3c5f98c8f526db9da383705726c05a8198fe9e18360",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-02.npz": "00551e86df86d58149191e15034a3ba62d9d13df55735079f9b5a71d43b85abb"
+    },
+    "2024-04-03": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-03.npz": "92772add92daaa666524e726b48f0587734f2ddf8f4d11d85742d705917e8ade",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-03.npz": "81fb1b7295cd0c65dbcb3a911539ab2e443e846ad1cddd8c076e03a3c9ea16af",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-03.npz": "6862698726a9a084c7db4b96a09a0bed22ae3a23de1a1b2165a37b3a3e8cecce",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-03.npz": "1d16ed96f8470f4caa0d2cc0cf03805862512f8ca4926c82ddc3f62bbd621e1c"
+    },
+    "2024-04-04": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-04.npz": "e1cefdece76481e02df5c759b083eb3e523c95e4cedc20e68cbe2aee7006bc03",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-04.npz": "34031d6bc8097dae8ed23fc46b9579bfcb251e1776d79d5e5b8d43fecfaadbda",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-04.npz": "20341f05884e8424800d89cf21964be396d581863f13f05be4d4107680dedade",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-04.npz": "de46d9d8c73a0b37882a440be490459708fe46b4cdc874831f78ff9731a93253"
+    },
+    "2024-04-05": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-05.npz": "f814c5d1391f91e18be7af6474753447d5fd8809b86af206a57d997efe17667c",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-05.npz": "0638e5735b64aeccafb597e1de35e8aea8bbce4d7b09d7792d3beed1f232c5a6",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-05.npz": "0b1747890f1c580b48a2889e9372dbf9188f08850e1dcf152154fc411fa35725",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-05.npz": "e4733aa3ced486b8b22484643407045bad5dfec25c8a98ecb3f5c4ff2753f412"
+    },
+    "2024-04-08": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-08.npz": "1cec17d62fc495f4dbee99f63dba70d1967a40bb50b283cf1d629a35f4863122",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-08.npz": "c3f4c222632575575014db637d82fcec3e6ec6a0d9ef512b38dd5fc44cc442d4",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-08.npz": "d54681dcbd865e172fdf03e2b69bd2a2a05c66defc89460e4a74ba620a86c90d",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-08.npz": "2c1f6c54bdf29a9df03a86a8ac1f1569335d537fb117d6e2fe47d65c6e5b0952"
+    },
+    "2024-04-09": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-09.npz": "71096cefebfe77e2591d366aa09c5b2ac9a1d18e797f18cadb779cffe32e37d6",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-09.npz": "e86270deef3beaa7ef3f6a5f336d015109b8b42c8ba4008c3ef109827143ebb1",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-09.npz": "139ef2b5a26e27de7c9ebbbf70b2f6d695f16dd674633d038f66b26a3ef21537",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-09.npz": "7a133206381fa30f8386be1fa83d9c8dc448636bbf1a389bd33ef0476d9cc85b"
+    },
+    "2024-04-10": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-10.npz": "6e2bb21fd909349477d64829f627f0b6808df06937df84009b47f1329958ed77",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-10.npz": "f69d15c406d1e72919a497bb0247570235509acd64674f5fe2858cdef12cb50f",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-10.npz": "1590b2205693af7e54151cdd33de7256b93573bfc0aea15cfe913d5b6ca238fc",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-10.npz": "dfc34cc2cc4ed1643a51610a5493941c23597033fe2d40d6b1a6c52b05d3a30f"
+    },
+    "2024-04-11": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-11.npz": "7ee6656c6e6a72a128915b55c5d514096452bcb91f78002f0b4a0054e45ee771",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-11.npz": "1ff1ed124e3648f880ed3cb667af0ce04ec3bf7856c52c923aa4b7f72dcfb6fe",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-11.npz": "dd00f260a3d19a06ad278a4ea10e12703515130ded4775d28c629b2296a557cb",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-11.npz": "009c5e8223b8fb3dca7867e713c9c337d1112c63c876afcaa7dabe1b01895356"
+    },
+    "2024-04-12": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-12.npz": "acdeaade5529192fe863f628b8136e56a8f4313274f48d6c09245f9ed6a15320",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-12.npz": "64a2e20c9a95c08eae8e50cda6c0b0b0317350aab09707924bcca97ad34e95cf",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-12.npz": "79dd8f936bf12544233c7b89976bf051d5a225628bb5115603956780c53b9a56",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-12.npz": "54fdde5b3deca8ac25f8f92efcd83bc7040a821b68f3457cadd500eb6a796bc7"
+    },
+    "2024-04-15": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-15.npz": "7821ed517d7ec3198e90f49030f41ae7dcf34df4907dff845cf0c99c9b5417d6",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-15.npz": "9967a3f470f6688852e5a2a1f653722045a301928514653865547c7592839f3e",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-15.npz": "7752a521a21b83eed19dda596204da1f12e2322aa64caad1e9ec72e4bde6f816",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-15.npz": "abb2203432b6918f2c72b919e5e15be5c04f746217e79a1b23b287467c739f46"
+    },
+    "2024-04-16": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-16.npz": "43083d3f745f6b123daa82889329f99efda745ed23ca2b44b4f914da15815e7c",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-16.npz": "0d845531a7c41704aa465a6f8a4b0b4d1ccdabfe809c792f7b1ebaad0bc98b79",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-16.npz": "9ef71ff0bc4f3702eaf735467fb5b47290c1a320890fe12efd8d07ed786566da",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-16.npz": "3dfffe0a456bca150226e9fa3a6c39928e92093b395689a7bdc9c98e79e75aec"
+    },
+    "2024-04-17": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-17.npz": "80b72bbde4b54173aa81cfff0b82e7be269550bd1c43049cf05289be23b6ce59",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-17.npz": "6d960cc0d1452beac2afef0ce7fa85dabfeb2c6b994d367d0c1f2453549b9caf",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-17.npz": "7126080c36fb5fba428ff8060f743d84f3ca531e6375297e0e35d0f98c98798f",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-17.npz": "735a5f1eb570e09e943fa5824a24bb82ab7c15ca20b103f9d784f21fc17710bf"
+    },
+    "2024-04-18": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-18.npz": "9f8775bdf57808bf6d4b92ef19aefb18410a8080efc6f2514cbd3d76e3929260",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-18.npz": "371e2f82cbda12da3d1654b77376c9c9f34383f2cab655b20be61f86c8e1e930",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-18.npz": "fe337b175de1ea6318e53465cc630cc985bd872bea1208dc831bc8a7170453f2",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-18.npz": "e5cdb4f7864ec7c316491e229eec240b2d302d228dfe61d5b95dc364e3ac1fb1"
+    },
+    "2024-04-19": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-19.npz": "52781c67df403af01e704290c0b5da0021ae5277eb3efb1ce1d599f56c3737f8",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-19.npz": "2751ecc485d524e960be5a90ac5e263087bd39b389cf72ee35884e299dcfe55a",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-19.npz": "c6c2c1a8681f9c862a81b6f4ee8eebb995e263e5ba52bb6d136cd63efd13fcc1",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-19.npz": "71822b541398605a4ebb4cb2dff51dfa11828e9ec763aebeaa8652004ef872cd"
+    },
+    "2024-04-22": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-22.npz": "ee0224e3c4e5a2235f58fe9ee81d7921f7286aa9aca5a941f8e83671d8797a40",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-22.npz": "3a0f3e3726eef7fc1324104d4e50f764bdf0d1dd1d3531a2520eee796bd7867a",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-22.npz": "89378ab733e9cec49e87558bfc1a46cb7f51d6be5edb135c0f7c05def59a7046",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-22.npz": "a5344d1f8f2d653cbd3c4de7e89c8815fb6fb1a3f7d35e131a5f3b687ae7f789"
+    },
+    "2024-04-23": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-23.npz": "89de014c4cf6f379b0d9a272ba2cd93101e87453b211ff66ab80e6db5f521425",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-23.npz": "6c5bafe3509c752ab256ef118e2048cede897a71254db72efcfd8d54fa62e985",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-23.npz": "0cd3caaeb721f73744b8cc2f9eaf6a385b4dcc5248a9a9865a147e469f4c4391",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-23.npz": "f0f61dedfef4b9bfcfb9fa2afd409c5c34966f7dffcdaa97c3cfae2ee91b7be2"
+    },
+    "2024-04-24": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-24.npz": "8998b3f6d2fa048d294971ce494bc15b620944f2dd9b89bff2ab928594a1a34c",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-24.npz": "6a0680aabd58629c9afca8ef2e369f2301ed7bac2a53b3100068ea581da35dcd",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-24.npz": "5f9baebdf437e3a204df03eeb2fb5f48b33e080a5053d92d3708e0f410473647",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-24.npz": "a1bb43f4c287c54708842ffde70473a8ffacdac3ea48fed6a402e54f4b33dd1b"
+    },
+    "2024-04-25": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-25.npz": "c0306833c39da0b5647c9e69e2b5b88c9c2073b9601f91db06fb8c2af35b384b",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-25.npz": "e4be42f889d46793b70bc977a6350a346a6e853fd620af786355d49be667995e",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-25.npz": "ec6e0d5c1a651a7e42675fb175383db9ef9c19556fa65bd69d1ed2571538cf72",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-25.npz": "9aa6fb09711e0217b6324c40b3f8bd1de448ecb078fc5eaf05be350ba3cf399d"
+    },
+    "2024-04-26": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-26.npz": "f8521312f381bfe4d4ea6303586897f4c646d22d8763ec7f0d414c570ead81d9",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-26.npz": "2111a508b8e7960afc262f2d35e1549c515e0b6178dff7bfdc252447e08a254c",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-26.npz": "b6c466faac55b44359117ce2f778fddac4553429ceae46b68038250ed99f19b7",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-26.npz": "1db89b162f5635a1743d94bb675070dea7764736ca5810b6759314f57c03042d"
+    },
+    "2024-04-29": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-29.npz": "a1d02e7a973dad6042d60eca7120e8115cfb7c50b82a47899f90dd279ff60dfb",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-29.npz": "3ae588375807e569e16bb17394646f6aa80afd4665b26a069bb6aff81c37e5ef",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-29.npz": "de946d99c9017328572d6d3283c722c9d90f01d78b8dde5f29442942093222c7",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-29.npz": "e3c14298db844e061f2486da766a0012317b886037853850d0e6db59f35b5627"
+    },
+    "2024-04-30": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-04-30.npz": "867ddd608677d2fc2e7191249f5643c59a56188dbab51c3dae873d484494c70e",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-04-30.npz": "518a01a59472c95dc8c371c23b582e72bb0406ba087c582462cd29857bdf4e4e",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-04-30.npz": "68ae344328dd2b5b4f3f2937e610908b1f2b0f5e5c8ee4e33b53c9a8bf04eac4",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-04-30.npz": "3d82e3797e4784fa44a8489d644391ae05b6e09d4744b2c28e77a30a1408c5c7"
+    },
+    "2024-05-01": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-01.npz": "3e1c7a1fe2e3206dc96d956a22401db9e14d2e4f121c2a03eaa2a5afa6277ad9",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-01.npz": "6aceb3e1d949ff7ddd4d795b1162030ef15c6f4ad7d40eb966a90234cd69110f",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-01.npz": "d3f49184a44d9217a9a61684e429d1bc8029ccb8f78274b5fb2d5a81326eb914",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-01.npz": "8fb727ecded1a5494141374e76b1b9825acd76d3a48fd1b2475ff7bd6dc98605"
+    },
+    "2024-05-02": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-02.npz": "582eba42fdc2646a20003f9db3fdea28c4a853c893fc3fbeecdba7a3c4464168",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-02.npz": "9525f202e8893093df2e78bf99c27c28fb9c0423e1a2623f2cbaaff3e2858d3d",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-02.npz": "48b40faa6f16f842e16a1389603acdaac2d098d640659f4697ebbf3e8c46df81",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-02.npz": "bf61ad0e3cd5145f414b86007d2d8753b72baf6a18a7ffde5abc385a295c926e"
+    },
+    "2024-05-03": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-03.npz": "812fbe8ab846a2a31090ab6eda5469513883181bb01dbb9327a1232de8b6341b",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-03.npz": "6160d78d1e3ff099f132587c9c4bbd16e48239e4fac355d7ee76932da2a161fa",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-03.npz": "6fc569af4d0b75a3b226c1405317075af38ae62b5d388aa548b85e6e1ff55423",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-03.npz": "37c7d12bfdba27ef7d6d136faba2c5fd40dc6d8d9d1a869e4e7b8fd97db72ee1"
+    },
+    "2024-05-06": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-06.npz": "071d12699180aff625705920f447399e164dbd2f5641ad97e968b1de6fb513fb",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-06.npz": "03e4f04aa94a33510e8a521a17719c903a6aa7c171efca36bcd5f0ea95c051fb",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-06.npz": "5d5df3f79368558449b0362abc53b2319709f19ebc810cf3995119e33ed8b89d",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-06.npz": "93e23ca405b03b37983cad1732a205c9debfc8edbe705882794451d2fb7aa456"
+    },
+    "2024-05-07": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-07.npz": "32565e5bbb6e5da2eb883b21c103518e11c5c767b8ee139160191e3c38b46126",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-07.npz": "908d1f77b3d77298cd4cbb4f2de5880a35c077cd885688a6d8f9f9443fffbeca",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-07.npz": "ad5b864f9f30ba05f0436675e73e7414ce84cc8c5eceefcd3c750440f67043c2",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-07.npz": "87a88f49d26e9cfcb35946198946e02da020f3d9b41c9e8ca1d5644c07f7b164"
+    },
+    "2024-05-08": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-08.npz": "fe9bd85b309b826314f8efbeb384413ccdef7dc8ba789a6c17b153cf4fd03ecf",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-08.npz": "1a0b39dd1768e1114f8403ca03e0800bae4d0b439772121988dba8f0fb96b004",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-08.npz": "c530152e6fa40f6a27b65dfd48c4d0d5d6a98fe9efb64bb7bd0843f37cdf703c",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-08.npz": "042faf4115b39759efc23a4484d123f0c5ff55dc064f33e18418493b7b0720d9"
+    },
+    "2024-05-09": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-09.npz": "24e709afabc9641d8274246a38e168b92ecbcfd0cdc615e87289d0ef5eeca25c",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-09.npz": "a97331306f79fe2bf8876c7482415db5e6af19a980f38bfa3e7a64ea17fa92a5",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-09.npz": "095915b4949f6ee4a39ac47fd93ccea2fee63afe1fda96ba83157e22cacda80c",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-09.npz": "8209a00abe336e64170f54c68d31ebaef2d29cc19c404691659eae3ef02eecb8"
+    },
+    "2024-05-10": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-10.npz": "6457b316d3c446655ef65a9ade22c15ec0af4bfc44e2c062b4d2ae9319900040",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-10.npz": "33c1dd0e46e4c197566aba159c45c96c93c8dcab2bbe9c9ab050682ff331b680",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-10.npz": "06dbf060631db8b7e587a7088466e15c30059511260a27fba81cd0bc8416e818",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-10.npz": "1bd1477503afaf574c8c94bdf00f5f804b94636d445ca13745c75fc5d21f0a58"
+    },
+    "2024-05-13": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-13.npz": "36a5f1438b67bea4609e5a9b987fea1c241931462a7bf5f211af28a724fb31a4",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-13.npz": "d5e71d800b1a14bd385c16e4d112b4106c705e51423472c2ff23033dcba28c0b",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-13.npz": "df881cc958e47b8fd62a98b0d8545da22818ff74d8424f0ca5c1f59489446765",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-13.npz": "9a4a9d830fa98ed95dbb817ddba72e13f18cdb81024a48119865d9391bc56691"
+    },
+    "2024-05-14": {
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_1s_e30\\dense_scores_best\\scores_2024-05-14.npz": "394fe1deea9f5272c0605f0d375d45a2f5527395efac54597515feec20fad8f4",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\outputs\\shockfm_training_v2\\pilot03_250ms_e30\\dense_scores_best_1s_aligned\\scores_2024-05-14.npz": "e25d9d06478709f875ba4cec6432c1deded3d9db61b9df5fa9c8a9af731803b4",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03_1s\\bars_2024-05-14.npz": "5e79f92c1a440ab56d42e872fc70c9d38502952c5a620e88da8625718b9a1350",
+      "C:\\Users\\hocke\\Desktop\\quant_portfolio_scaffold\\futures_research\\data\\processed\\shockfm_dataset_v2\\pilot03\\bars_2024-05-14.npz": "599f7b121d700da476ef723a9b124d53f861f2a7311d9ece2c94b5ebea446d84"
+    }
+  },
+  "model_info": {
+    "1s": {
+      "config": {
+        "group_vocab_sizes": {
+          "price_activity": 540,
+          "event_intensity": 625,
+          "flow": 225,
+          "book_activity": 125,
+          "spread_microprice": 189,
+          "l1_depth": 729
+        },
+        "groups": [
+          "price_activity",
+          "event_intensity",
+          "flow",
+          "book_activity",
+          "spread_microprice",
+          "l1_depth"
+        ],
+        "seq_len": 19,
+        "d_model": 128,
+        "n_layers": 3,
+        "n_heads": 4,
+        "d_ff": 512,
+        "dropout": 0.1,
+        "tie_group_embeddings": false
+      },
+      "checkpoint_sha256": "f54e79319c7eef1fe04cbcaa32d157260cc1e8f23205da60f4148b211e9c4bc3",
+      "model_source_sha256": "0417dea6ee8ac85c8f70ceb9b29fa261d8bb0afa2ea02c4a5615a8708a91b66f",
+      "torch": "2.5.1+cu121",
+      "training_seed": 2026,
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3080 Ti Laptop GPU"
+    },
+    "250ms": {
+      "config": {
+        "group_vocab_sizes": {
+          "price_activity": 405,
+          "event_intensity": 625,
+          "flow": 125,
+          "book_activity": 125,
+          "spread_microprice": 189,
+          "l1_depth": 729
+        },
+        "groups": [
+          "price_activity",
+          "event_intensity",
+          "flow",
+          "book_activity",
+          "spread_microprice",
+          "l1_depth"
+        ],
+        "seq_len": 79,
+        "d_model": 128,
+        "n_layers": 3,
+        "n_heads": 4,
+        "d_ff": 512,
+        "dropout": 0.1,
+        "tie_group_embeddings": false
+      },
+      "checkpoint_sha256": "3a9a4361297e857473a2b36d4972b48388ad996ffffe8c34e8b74110d280bbf3",
+      "model_source_sha256": "0417dea6ee8ac85c8f70ceb9b29fa261d8bb0afa2ea02c4a5615a8708a91b66f",
+      "torch": "2.5.1+cu121",
+      "training_seed": 2026,
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3080 Ti Laptop GPU"
+    }
+  },
+  "train_dates": [
+    "2024-04-01",
+    "2024-04-02",
+    "2024-04-03",
+    "2024-04-04",
+    "2024-04-05",
+    "2024-04-08",
+    "2024-04-09",
+    "2024-04-10",
+    "2024-04-11",
+    "2024-04-12",
+    "2024-04-15",
+    "2024-04-16",
+    "2024-04-17",
+    "2024-04-18",
+    "2024-04-19",
+    "2024-04-22",
+    "2024-04-23",
+    "2024-04-24",
+    "2024-04-25",
+    "2024-04-26",
+    "2024-04-29",
+    "2024-04-30",
+    "2024-05-01",
+    "2024-05-02"
+  ],
+  "validation_dates": [
+    "2024-05-03",
+    "2024-05-06",
+    "2024-05-07",
+    "2024-05-08",
+    "2024-05-09",
+    "2024-05-10",
+    "2024-05-13",
+    "2024-05-14"
+  ],
+  "seeds": [
+    2026,
+    17,
+    29
+  ],
+  "pca_per_day": 1024,
+  "batch_size": 128,
+  "threads": 4,
+  "numpy": "2.3.3",
+  "linear_only": false,
+  "dim": 128
+}
