@@ -1,0 +1,248 @@
+{
+  "scope": "Exact raw naive-clock timestamp/price matches, not an exchange timezone or session-coverage proof",
+  "csv_sha256": "60c22ac60319cd5c57b97a800ec08df1185b54b26ceb44d4964e773c97033f84",
+  "manifest_sha256": "8721a88a3d92a8dddafaaaf2e8ad6e701805c4403174d5985e6abbed2ed581ab",
+  "script_sha256": "c0ea333bef90f12237cdf3d0b5632e8c7364c15f3fbc6fb084c87a619544eefc",
+  "raw_sources": [
+    {
+      "day": "2024-02-13",
+      "size": 43789704,
+      "mtime_ns": 1772250840642497100,
+      "requested_timestamps": 54,
+      "raw_rows_at_requested_timestamps": 58
+    },
+    {
+      "day": "2024-02-14",
+      "size": 37213567,
+      "mtime_ns": 1772250841615356000,
+      "requested_timestamps": 27,
+      "raw_rows_at_requested_timestamps": 28
+    },
+    {
+      "day": "2024-02-15",
+      "size": 31655670,
+      "mtime_ns": 1772250842428854900,
+      "requested_timestamps": 12,
+      "raw_rows_at_requested_timestamps": 12
+    },
+    {
+      "day": "2024-02-16",
+      "size": 34018648,
+      "mtime_ns": 1772250843296117100,
+      "requested_timestamps": 34,
+      "raw_rows_at_requested_timestamps": 36
+    },
+    {
+      "day": "2024-02-20",
+      "size": 37180105,
+      "mtime_ns": 1772250844480193500,
+      "requested_timestamps": 18,
+      "raw_rows_at_requested_timestamps": 19
+    },
+    {
+      "day": "2024-02-21",
+      "size": 37891568,
+      "mtime_ns": 1772250845469494500,
+      "requested_timestamps": 228,
+      "raw_rows_at_requested_timestamps": 233
+    },
+    {
+      "day": "2024-02-22",
+      "size": 35510005,
+      "mtime_ns": 1772250846346464000,
+      "requested_timestamps": 27,
+      "raw_rows_at_requested_timestamps": 31
+    },
+    {
+      "day": "2024-02-26",
+      "size": 26268359,
+      "mtime_ns": 1772250847869319400,
+      "requested_timestamps": 2,
+      "raw_rows_at_requested_timestamps": 3
+    },
+    {
+      "day": "2024-02-27",
+      "size": 25669498,
+      "mtime_ns": 1772250848520501400,
+      "requested_timestamps": 2,
+      "raw_rows_at_requested_timestamps": 2
+    }
+  ],
+  "all_archived_rows": 301,
+  "all_counts": {
+    "event": {
+      "exact_trade": 301
+    },
+    "anchor": {
+      "exact_trade": 301
+    }
+  },
+  "clock_aligned_rows": 124,
+  "clock_aligned_counts": {
+    "event": {
+      "exact_trade": 124
+    },
+    "anchor": {
+      "exact_trade": 124
+    }
+  },
+  "distinct_aligned_event_anchor_tuples": 82,
+  "distinct_aligned_counts": {
+    "event": {
+      "exact_trade": 82
+    },
+    "anchor": {
+      "exact_trade": 82
+    }
+  },
+  "validation_rows": [
+    {
+      "export_row_id": "299",
+      "date_ymd": "2024-02-27",
+      "split": "val",
+      "model_name": "velocity_x_intensity",
+      "direction": "up",
+      "ts_us": "1709046001240754",
+      "event_price": "5082.25",
+      "shock_anchor_ts_us": "1709046000082017",
+      "shock_anchor_price": "5079.25",
+      "event_timestamp_rows": 1,
+      "event_valid_trade_rows": 1,
+      "event_price_matching_trade_rows": 1,
+      "event_status": "exact_trade",
+      "anchor_timestamp_rows": 1,
+      "anchor_valid_trade_rows": 1,
+      "anchor_price_matching_trade_rows": 1,
+      "anchor_status": "exact_trade"
+    },
+    {
+      "export_row_id": "300",
+      "date_ymd": "2024-02-27",
+      "split": "val",
+      "model_name": "vol_normalized",
+      "direction": "up",
+      "ts_us": "1709046001240754",
+      "event_price": "5082.25",
+      "shock_anchor_ts_us": "1709046000082017",
+      "shock_anchor_price": "5079.25",
+      "event_timestamp_rows": 1,
+      "event_valid_trade_rows": 1,
+      "event_price_matching_trade_rows": 1,
+      "event_status": "exact_trade",
+      "anchor_timestamp_rows": 1,
+      "anchor_valid_trade_rows": 1,
+      "anchor_price_matching_trade_rows": 1,
+      "anchor_status": "exact_trade"
+    }
+  ],
+  "per_day": [
+    {
+      "day": "2024-02-12",
+      "rows": 0,
+      "event": {},
+      "anchor": {}
+    },
+    {
+      "day": "2024-02-13",
+      "rows": 43,
+      "event": {
+        "exact_trade": 43
+      },
+      "anchor": {
+        "exact_trade": 43
+      }
+    },
+    {
+      "day": "2024-02-14",
+      "rows": 22,
+      "event": {
+        "exact_trade": 22
+      },
+      "anchor": {
+        "exact_trade": 22
+      }
+    },
+    {
+      "day": "2024-02-15",
+      "rows": 12,
+      "event": {
+        "exact_trade": 12
+      },
+      "anchor": {
+        "exact_trade": 12
+      }
+    },
+    {
+      "day": "2024-02-16",
+      "rows": 24,
+      "event": {
+        "exact_trade": 24
+      },
+      "anchor": {
+        "exact_trade": 24
+      }
+    },
+    {
+      "day": "2024-02-20",
+      "rows": 19,
+      "event": {
+        "exact_trade": 19
+      },
+      "anchor": {
+        "exact_trade": 19
+      }
+    },
+    {
+      "day": "2024-02-21",
+      "rows": 156,
+      "event": {
+        "exact_trade": 156
+      },
+      "anchor": {
+        "exact_trade": 156
+      }
+    },
+    {
+      "day": "2024-02-22",
+      "rows": 22,
+      "event": {
+        "exact_trade": 22
+      },
+      "anchor": {
+        "exact_trade": 22
+      }
+    },
+    {
+      "day": "2024-02-23",
+      "rows": 0,
+      "event": {},
+      "anchor": {}
+    },
+    {
+      "day": "2024-02-26",
+      "rows": 1,
+      "event": {
+        "exact_trade": 1
+      },
+      "anchor": {
+        "exact_trade": 1
+      }
+    },
+    {
+      "day": "2024-02-27",
+      "rows": 2,
+      "event": {
+        "exact_trade": 2
+      },
+      "anchor": {
+        "exact_trade": 2
+      }
+    },
+    {
+      "day": "2024-02-28",
+      "rows": 0,
+      "event": {},
+      "anchor": {}
+    }
+  ]
+}
