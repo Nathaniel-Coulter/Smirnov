@@ -1,0 +1,177 @@
+{
+  "scope": "development exploratory; overlapping timestamps, two validation dates; not independent test; clusters not shock mechanisms by themselves",
+  "train_sample_stride_seconds": 10,
+  "train_fit_count": 28690,
+  "cluster_count": 8,
+  "pca_dimensions": 16,
+  "seed": 2026,
+  "fit": "train-only StandardScaler, randomized PCA, unwhitened Euclidean KMeans, 10 restarts",
+  "forecast_timing": "context ends at previous second; next 20 second closes used for outcome; no current/future info in clustering",
+  "raw_control": "199-dimensional raw history control; not all original token inputs",
+  "training": {
+    "raw_history": {
+      "pca_explained_variance_16": 0.49567100405693054,
+      "train_counts": [
+        62268,
+        47578,
+        27853,
+        37433,
+        356,
+        23727,
+        67726,
+        19879
+      ],
+      "novelty_train99": 13.503376960754395
+    },
+    "latent_1s": {
+      "pca_explained_variance_16": 0.7040849924087524,
+      "train_counts": [
+        27320,
+        36153,
+        36832,
+        34375,
+        58904,
+        34701,
+        25506,
+        33029
+      ],
+      "novelty_train99": 9.865737915039062
+    },
+    "latent_250ms": {
+      "pca_explained_variance_16": 0.5915541648864746,
+      "train_counts": [
+        33856,
+        37397,
+        28704,
+        37849,
+        34818,
+        29823,
+        44864,
+        39509
+      ],
+      "novelty_train99": 8.673307418823242
+    }
+  },
+  "validation": [
+    {
+      "day": "2024-02-27",
+      "representation": "raw_history",
+      "n": 28682,
+      "train_to_val_occupancy_js_nats": 0.016246217653279188,
+      "alternate_seed_ari": 0.9949540153382861,
+      "min_cluster_count": 31,
+      "max_cluster_count": 7867,
+      "cluster_mean_forecast_r2": 0.12878861382416562,
+      "unconditional_mean_future_excursion": 0.5760843037445087,
+      "novelty_top1_future_excursion": 0.993006993006993,
+      "novelty_train99_exceedance_fraction": 0.011435743671989402
+    },
+    {
+      "day": "2024-02-27",
+      "representation": "latent_1s",
+      "n": 28682,
+      "train_to_val_occupancy_js_nats": 0.006492214803923219,
+      "alternate_seed_ari": 0.998952245709824,
+      "min_cluster_count": 2408,
+      "max_cluster_count": 7453,
+      "cluster_mean_forecast_r2": 0.01791396828116021,
+      "unconditional_mean_future_excursion": 0.5760843037445087,
+      "novelty_top1_future_excursion": 0.6791958041958042,
+      "novelty_train99_exceedance_fraction": 0.0020221741859005648
+    },
+    {
+      "day": "2024-02-27",
+      "representation": "latent_250ms",
+      "n": 28682,
+      "train_to_val_occupancy_js_nats": 0.010883355145608214,
+      "alternate_seed_ari": 0.9137729543168988,
+      "min_cluster_count": 1997,
+      "max_cluster_count": 5817,
+      "cluster_mean_forecast_r2": -0.0007642956731555017,
+      "unconditional_mean_future_excursion": 0.5760843037445087,
+      "novelty_top1_future_excursion": 0.6617132867132867,
+      "novelty_train99_exceedance_fraction": 0.00460218952653232
+    },
+    {
+      "day": "2024-02-28",
+      "representation": "raw_history",
+      "n": 28682,
+      "train_to_val_occupancy_js_nats": 0.027519406243301008,
+      "alternate_seed_ari": 0.9960489321143077,
+      "min_cluster_count": 45,
+      "max_cluster_count": 8627,
+      "cluster_mean_forecast_r2": -0.007186354709349807,
+      "unconditional_mean_future_excursion": 0.6046126490481836,
+      "novelty_top1_future_excursion": 0.9790209790209791,
+      "novelty_train99_exceedance_fraction": 0.006171117774213792
+    },
+    {
+      "day": "2024-02-28",
+      "representation": "latent_1s",
+      "n": 28682,
+      "train_to_val_occupancy_js_nats": 0.0036811296900040036,
+      "alternate_seed_ari": 0.9989740772875505,
+      "min_cluster_count": 2550,
+      "max_cluster_count": 6678,
+      "cluster_mean_forecast_r2": -0.0442200275928093,
+      "unconditional_mean_future_excursion": 0.6046126490481836,
+      "novelty_top1_future_excursion": 0.7194055944055944,
+      "novelty_train99_exceedance_fraction": 0.0020221741859005648
+    },
+    {
+      "day": "2024-02-28",
+      "representation": "latent_250ms",
+      "n": 28682,
+      "train_to_val_occupancy_js_nats": 0.007729898143268548,
+      "alternate_seed_ari": 0.8925251595663105,
+      "min_cluster_count": 2239,
+      "max_cluster_count": 5118,
+      "cluster_mean_forecast_r2": -0.03886638265320186,
+      "unconditional_mean_future_excursion": 0.6046126490481836,
+      "novelty_top1_future_excursion": 0.6791958041958042,
+      "novelty_train99_exceedance_fraction": 0.005543546475141203
+    }
+  ],
+  "cross_representation_ari": [
+    {
+      "day": "2024-02-27",
+      "a": "raw_history",
+      "b": "latent_1s",
+      "ari": 0.15294239059079046
+    },
+    {
+      "day": "2024-02-27",
+      "a": "raw_history",
+      "b": "latent_250ms",
+      "ari": 0.156197494920031
+    },
+    {
+      "day": "2024-02-27",
+      "a": "latent_1s",
+      "b": "latent_250ms",
+      "ari": 0.4356965920733529
+    },
+    {
+      "day": "2024-02-28",
+      "a": "raw_history",
+      "b": "latent_1s",
+      "ari": 0.1356291441947663
+    },
+    {
+      "day": "2024-02-28",
+      "a": "raw_history",
+      "b": "latent_250ms",
+      "ari": 0.1528840304890238
+    },
+    {
+      "day": "2024-02-28",
+      "a": "latent_1s",
+      "b": "latent_250ms",
+      "ari": 0.39809681077245895
+    }
+  ],
+  "score_summary_sha256": {
+    "one": "c9b4c18d9bffdbcd832c4b3d7927c8afc2f0965475db910f7a5d7f40a3bc6a87",
+    "quarter": "0c6bbd5c4e12a11cef6c6355f05f6f7d0775d662babee1271cc433b96ac974d3"
+  }
+}

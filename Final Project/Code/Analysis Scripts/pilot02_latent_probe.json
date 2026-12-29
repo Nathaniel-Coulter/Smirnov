@@ -1,0 +1,109 @@
+{
+  "scope": "Exploratory development; same validation days used for checkpoint selection; no test scored",
+  "horizon": 20,
+  "time_origin": "previous scored second close; forecast includes scored target second",
+  "raw_control": "19 prior scored states: returns (earliest return zeroed), log1p trade/message counts and sizes, spread and OBI; raw history and summary moments; not all source token features",
+  "ridge_penalty": 0.01,
+  "train_n": 286820,
+  "raw_dimensions": 199,
+  "latent_dimensions": 128,
+  "standardized_latent_covariance_eigen_effective_rank": 38.16587144795086,
+  "standardized_latent_covariance_participation_ratio": 20.297243079958662,
+  "largest_10_eigenvalues": [
+    15.419487036783627,
+    13.42561661330848,
+    9.848596991121687,
+    8.801728591890354,
+    6.82147990118244,
+    6.559218156132453,
+    4.976791742883235,
+    4.342520788120987,
+    3.8819333268448917,
+    2.9882901089781626
+  ],
+  "train_dates": [
+    "2024-02-12",
+    "2024-02-13",
+    "2024-02-14",
+    "2024-02-15",
+    "2024-02-16",
+    "2024-02-20",
+    "2024-02-21",
+    "2024-02-22",
+    "2024-02-23",
+    "2024-02-26"
+  ],
+  "validation": [
+    {
+      "day": "2024-02-27",
+      "n": 28682,
+      "all_mean_excursion": 0.5760843037445087,
+      "models": {
+        "train_mean": {
+          "log_rmse": 0.22270439063472952,
+          "log_r2_vs_validation_mean": -0.10308223021631102,
+          "top1pct_mean_excursion": null,
+          "top1pct_count": null,
+          "log_correlation": null
+        },
+        "raw_history": {
+          "log_rmse": 0.18919922880996484,
+          "log_r2_vs_validation_mean": 0.20386071640726622,
+          "top1pct_mean_excursion": 1.2832167832167831,
+          "top1pct_count": 286,
+          "log_correlation": 0.47858634732389205
+        },
+        "latent": {
+          "log_rmse": 0.19058244301850608,
+          "log_r2_vs_validation_mean": 0.19217719460445115,
+          "top1pct_mean_excursion": 1.2447552447552448,
+          "top1pct_count": 286,
+          "log_correlation": 0.4773067610728799
+        },
+        "raw_plus_latent": {
+          "log_rmse": 0.18842306499577433,
+          "log_r2_vs_validation_mean": 0.21037942170225454,
+          "top1pct_mean_excursion": 1.3006993006993006,
+          "top1pct_count": 286,
+          "log_correlation": 0.48734681814290204
+        }
+      }
+    },
+    {
+      "day": "2024-02-28",
+      "n": 28682,
+      "all_mean_excursion": 0.6046126490481836,
+      "models": {
+        "train_mean": {
+          "log_rmse": 0.21534766889143286,
+          "log_r2_vs_validation_mean": -0.05556858755585026,
+          "top1pct_mean_excursion": null,
+          "top1pct_count": null,
+          "log_correlation": null
+        },
+        "raw_history": {
+          "log_rmse": 0.19578832062015777,
+          "log_r2_vs_validation_mean": 0.12747140215275954,
+          "top1pct_mean_excursion": 1.1748251748251748,
+          "top1pct_count": 286,
+          "log_correlation": 0.38924506214540555
+        },
+        "latent": {
+          "log_rmse": 0.19768847809801504,
+          "log_r2_vs_validation_mean": 0.11045315477608098,
+          "top1pct_mean_excursion": 1.131118881118881,
+          "top1pct_count": 286,
+          "log_correlation": 0.3784636141211002
+        },
+        "raw_plus_latent": {
+          "log_rmse": 0.19549210295810263,
+          "log_r2_vs_validation_mean": 0.13010958673283812,
+          "top1pct_mean_excursion": 1.187062937062937,
+          "top1pct_count": 286,
+          "log_correlation": 0.393029881704465
+        }
+      }
+    }
+  ],
+  "source_score_summary_sha256": "c9b4c18d9bffdbcd832c4b3d7927c8afc2f0965475db910f7a5d7f40a3bc6a87"
+}

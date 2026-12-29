@@ -1,0 +1,108 @@
+{
+  "scope": "exploratory; frozen representations, training-only fit, development validation; no test",
+  "raw_control": "19s raw history; not all original tokenizer inputs; float32 raw features then float64 regression",
+  "ridge_penalty": 0.01,
+  "train_n": 286820,
+  "validation": [
+    {
+      "day": "2024-02-27",
+      "n": 28682,
+      "models": {
+        "raw": {
+          "log_rmse": 0.18919922881692955,
+          "log_r2": 0.203860716348652,
+          "top1_mean_excursion": 1.2832167832167831,
+          "dimensions": 199
+        },
+        "latent_1s": {
+          "log_rmse": 0.19058244301850608,
+          "log_r2": 0.19217719460445115,
+          "top1_mean_excursion": 1.2447552447552448,
+          "dimensions": 128
+        },
+        "latent_250ms": {
+          "log_rmse": 0.19153995865231654,
+          "log_r2": 0.18403955031334418,
+          "top1_mean_excursion": 1.2132867132867133,
+          "dimensions": 128
+        },
+        "both_latents": {
+          "log_rmse": 0.1901775534459594,
+          "log_r2": 0.19560596367595195,
+          "top1_mean_excursion": 1.2307692307692308,
+          "dimensions": 256
+        },
+        "raw_plus_1s": {
+          "log_rmse": 0.1884230650273154,
+          "log_r2": 0.21037942143789756,
+          "top1_mean_excursion": 1.3006993006993006,
+          "dimensions": 327
+        },
+        "raw_plus_250ms": {
+          "log_rmse": 0.18864433553086754,
+          "log_r2": 0.20852378521669668,
+          "top1_mean_excursion": 1.2858391608391608,
+          "dimensions": 327
+        },
+        "raw_plus_both": {
+          "log_rmse": 0.18843598709397213,
+          "log_r2": 0.21027111325781755,
+          "top1_mean_excursion": 1.2788461538461537,
+          "dimensions": 455
+        }
+      }
+    },
+    {
+      "day": "2024-02-28",
+      "n": 28682,
+      "models": {
+        "raw": {
+          "log_rmse": 0.1957883205480059,
+          "log_r2": 0.1274714027958479,
+          "top1_mean_excursion": 1.1748251748251748,
+          "dimensions": 199
+        },
+        "latent_1s": {
+          "log_rmse": 0.1976884780980151,
+          "log_r2": 0.11045315477608075,
+          "top1_mean_excursion": 1.131118881118881,
+          "dimensions": 128
+        },
+        "latent_250ms": {
+          "log_rmse": 0.1976340604699156,
+          "log_r2": 0.11094281777894621,
+          "top1_mean_excursion": 1.0952797202797202,
+          "dimensions": 128
+        },
+        "both_latents": {
+          "log_rmse": 0.19665212010618183,
+          "log_r2": 0.11975539176157213,
+          "top1_mean_excursion": 1.1555944055944056,
+          "dimensions": 256
+        },
+        "raw_plus_1s": {
+          "log_rmse": 0.19549210291634023,
+          "log_r2": 0.1301095871045025,
+          "top1_mean_excursion": 1.187062937062937,
+          "dimensions": 327
+        },
+        "raw_plus_250ms": {
+          "log_rmse": 0.19517288732267793,
+          "log_r2": 0.13294812501929865,
+          "top1_mean_excursion": 1.2185314685314685,
+          "dimensions": 327
+        },
+        "raw_plus_both": {
+          "log_rmse": 0.19516192463110282,
+          "log_r2": 0.13304552538535697,
+          "top1_mean_excursion": 1.2211538461538463,
+          "dimensions": 455
+        }
+      }
+    }
+  ],
+  "source_hashes": {
+    "one": "c9b4c18d9bffdbcd832c4b3d7927c8afc2f0965475db910f7a5d7f40a3bc6a87",
+    "quarter": "0c6bbd5c4e12a11cef6c6355f05f6f7d0775d662babee1271cc433b96ac974d3"
+  }
+}
